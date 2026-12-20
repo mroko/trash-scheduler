@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TrashScheduler.Core/TrashScheduler.Core.csproj" />
+    <Project Path="src/TrashScheduler.Mobile/TrashScheduler.Mobile.csproj">
+      <Deploy />
+    </Project>
+    <Project Path="src/TrashScheduler.Parser/TrashScheduler.Parser.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TrashScheduler.Core.Tests/TrashScheduler.Core.Tests.csproj" />
+    <Project Path="tests/TrashScheduler.Parser.Tests/TrashScheduler.Parser.Tests.csproj" />
+  </Folder>
+</Solution>
