@@ -1,0 +1,61 @@
+namespace TrashScheduler.Core;
+
+/// <summary>Names are written out here, so they don't depend on the phone's language data.</summary>
+public static class PolishText
+{
+    private static readonly string[] Weekdays =
+        ["niedziela", "poniedziałek", "wtorek", "środa", "czwartek", "piątek", "sobota"];
+
+    private static readonly string[] MonthsGenitive =
+        ["stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca", "lipca", "sierpnia", "września", "października", "listopada", "grudnia"];
+
+    public static string Name(WasteType type) => type switch
+    {
+        WasteType.Bio => "Bio z kuchni",
+        WasteType.Large => "Gabaryty",
+        WasteType.Paper => "Makulatura",
+        WasteType.Green => "Odpady zielone",
+        WasteType.Plastic => "Plastik",
+        WasteType.Ashes => "Popioły",
+        WasteType.Glass => "Szkło",
+        WasteType.Mixed => "Zmieszane",
+        _ => throw new ArgumentOutOfRangeException(nameof(type), type, null),
+    };
+
+    /// <summary>"Bio z kuchni, Plastik i Zmieszane"</summary>
+    public static string Names(IReadOnlyList<WasteType> types) => types.Count switch
+    {
+        0 => "",
+        1 => Name(types[0]),
+        _ => string.Join(", ", types.SkipLast(1).Select(Name)) + " i " + Name(types[^1]),
+    };
+
+    /// <summary>"niedziela, 20 grudnia"</summary>
+    public static string LongDate(DateOnly date) =>
+        $"{Weekdays[(int)date.DayOfWeek]}, {date.Day} {MonthsGenitive[date.Month - 1]}";
+
+    /// <summary>"Dziś", "Pojutrze", "Za 5 dni", "3 dni temu"</summary>
+    public static string RelativeDay(DateOnly date, DateOnly today) => (date.DayNumber - today.DayNumber) switch
+    {
+        0 => "Dziś",
+        1 => "Jutro",
+        2 => "Pojutrze",
+        -1 => "Wczoraj",
+        -2 => "Przedwczoraj",
+        > 0 and var days => $"Za {days} dni",
+        var days => $"{-days} dni temu",
+    };
+
+    /// <summary>"Jutro (poniedziałek, 21 grudnia): Szkło"</summary>
+    public static string HomeLine(Collection collection, DateOnly today) =>
+        $"{RelativeDay(collection.Date, today)} ({LongDate(collection.Date)}): {Names(collection.Types)}";
+
+    /// <summary>Depends on the day it is shown: an evening reminder delayed past midnight must say "today".</summary>
+    public static string Notification(Collection collection, DateOnly today) =>
+        (collection.Date.DayNumber - today.DayNumber) switch
+        {
+            0 => $"Odbiór dziś ({LongDate(collection.Date)}): {Names(collection.Types)}",
+            1 => $"Wystaw dziś: {Names(collection.Types)} (odbiór jutro, {LongDate(collection.Date)})",
+            _ => throw new ArgumentException("Reminders are only for today's or tomorrow's collection.", nameof(collection)),
+        };
+}
