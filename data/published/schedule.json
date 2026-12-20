@@ -1,0 +1,5689 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-20T11:26:08.6356899+00:00",
+  "areas": [
+    {
+      "id": "1",
+      "name": "Rejon 1",
+      "housing": "single"
+    },
+    {
+      "id": "2",
+      "name": "Rejon 2",
+      "housing": "single"
+    },
+    {
+      "id": "3",
+      "name": "Rejon 3",
+      "housing": "single"
+    },
+    {
+      "id": "4",
+      "name": "Rejon 4",
+      "housing": "single"
+    },
+    {
+      "id": "5",
+      "name": "Rejon 5",
+      "housing": "single"
+    },
+    {
+      "id": "6",
+      "name": "Rejon 6",
+      "housing": "single"
+    },
+    {
+      "id": "multi",
+      "name": "Zabudowa wielorodzinna",
+      "housing": "multi"
+    }
+  ],
+  "coverage": {
+    "1": [
+      {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      }
+    ],
+    "2": [
+      {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      }
+    ],
+    "3": [
+      {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      }
+    ],
+    "4": [
+      {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      }
+    ],
+    "5": [
+      {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      }
+    ],
+    "6": [
+      {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      }
+    ],
+    "multi": [
+      {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      }
+    ]
+  },
+  "streets": [
+    {
+      "name": "1 Maja",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "12-go Marca",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Adama Asnyka",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Adama Mickiewicza",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Adama Świerzyńskiego",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Akacjowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Aleja Jana Pawła II",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Aleja Lipowa",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null,
+          "numbers": [
+            {
+              "parity": "odd",
+              "exclude": [
+                11,
+                13,
+                15,
+                17,
+                19
+              ]
+            }
+          ]
+        },
+        {
+          "area": "4",
+          "validFrom": "2026-01-01",
+          "validTo": null,
+          "numbers": [
+            {
+              "parity": "even",
+              "from": "24B1",
+              "to": "98"
+            },
+            {
+              "parity": "odd",
+              "from": "11",
+              "to": "19"
+            }
+          ]
+        },
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null,
+          "numbers": [
+            {
+              "parity": "even",
+              "from": "2",
+              "to": "24"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Aleksandra Zawadzkiego",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Antoniego Abrahama",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Augustyna Necla",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Azaliowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Biwakowa",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Błękitna",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Bociania",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Bolesława Prusa",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Bosmańska",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Bratkowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Brzozowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Bukowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Bursztynowa",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Cechowa",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Chabrowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Chmielna",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Cicha",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Cisowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Cypriana Kamila Norwida",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Cyprysowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Czesława Miłosza",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Czesława Niemena",
+      "assignments": []
+    },
+    {
+      "name": "Dębowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Dębowe Zacisze",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Długa",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Drogowców",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Drużynowa",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Działkowców",
+      "assignments": []
+    },
+    {
+      "name": "Elizy Orzeszkowej",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Feliksa Nowowiejskiego",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Fiołkowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Floriana Ceynowy",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Franciszka Fenikowskiego",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Fryderyka Chopina",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Gajowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Garncarska",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Gawędy",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Gdańska",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Głogowa",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Gniewowska",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Górna",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Graniczna",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Grażyny Bacewicz",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Handlowa",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Harcerska",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Henryka Mikołaja Góreckiego",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Henryka Wieniawskiego",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Hieronima Derdowskiego",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Ignacego Paderewskiego",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Irysowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Jana Brzechwy",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Jana III Sobieskiego",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Jantarowa",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Jara",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Jarzębinowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Jaśminowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Jaworowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Jesionowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Jęczmienna",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Jodłowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Józefa Wybickiego",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Juliusza Słowackiego",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Kamienna",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Karola Szymanowskiego",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Kasztanowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Kazimierska",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Klonowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Kolejowa",
+      "assignments": []
+    },
+    {
+      "name": "Konwaliowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Korzenna",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Kościelna",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Krajobrazowa",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Krokusowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Królowej Marysieńki",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Krótka",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Krucza",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Krzysztofa Komedy",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "ks. Albina Potrackiego",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "ks. Janusza Pasierba",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Ks. Józefa Poniatowskiego",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "ks. Tadeusza Semmerlinga",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Kwiatowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Lawendowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Leszczynowa",
+      "assignments": []
+    },
+    {
+      "name": "Leśna",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Letnia",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Liliowa",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Łąkowa",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Łopianowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Łososiowa",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Łubinowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Malinowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-04-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Marii Konopnickiej",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Marynarska",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Michała Ogińskiego",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Mieczysława Karłowicza",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Miętowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Mikołaja Reja",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Miła",
+      "assignments": [
+        {
+          "area": "4",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Miodowa",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Młyńska",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Modrzewiowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Morelowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Morska",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Mostowa",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Na Skarpie",
+      "assignments": []
+    },
+    {
+      "name": "Nasienna",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Nowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Objazdowa",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Obozowa",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Obwodowa",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Ogrodników",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Ogrodowa",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Okrężna",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Olchowa",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Olimpijska",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Oliwkowa",
+      "assignments": []
+    },
+    {
+      "name": "Orkiszowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Osadnicza",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Owocowa",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Owsiana",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Parkowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Pawła Bielawy",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Piaskowa",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Pionierów",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Plac Św. Antoniego",
+      "assignments": []
+    },
+    {
+      "name": "Płk. Stanisława Dąbka",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Podgórna",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Podleśna",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Pogodna",
+      "assignments": [
+        {
+          "area": "4",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Polna",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Poprzeczna",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Potokowa",
+      "assignments": []
+    },
+    {
+      "name": "Poziomkowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-04-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Prosta",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Przemysłowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Przyjemna",
+      "assignments": [
+        {
+          "area": "4",
+          "validFrom": "2026-04-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Pszenna",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Pucka",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null,
+          "numbers": [
+            {
+              "parity": "odd",
+              "from": "7",
+              "to": "61"
+            }
+          ]
+        },
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null,
+          "numbers": [
+            {
+              "parity": "even",
+              "from": "58D",
+              "to": "98"
+            }
+          ]
+        },
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null,
+          "numbers": [
+            {
+              "parity": "even",
+              "from": "10A",
+              "to": "58"
+            }
+          ]
+        },
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null,
+          "numbers": [
+            {
+              "parity": "even",
+              "from": "2",
+              "to": "10"
+            },
+            {
+              "parity": "odd",
+              "from": "1",
+              "to": "5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Radosna",
+      "assignments": [
+        {
+          "area": "4",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Rajdowa",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Rajska",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Rekowska",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Rolnicza",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Różana",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Rumiankowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Rymarska",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Rzeczna",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Rzemieślnicza",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Sadowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Sielanki",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Skautów",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Słoneczna",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Słowikowa",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Sosnowa",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Spacerowa",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Spokojna",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Sportowa",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Spółdzielcza",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Stanisława Moniuszki",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Stolarska",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Storczykowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Szafranowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Szczęśliwa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Szkolna",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Św. Jakuba",
+      "assignments": [
+        {
+          "area": "4",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Św. Józefa",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Św. Wojciecha",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Świerkowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Tarasowa",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Tatarakowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Tenisowa",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Tęczowa",
+      "assignments": [
+        {
+          "area": "4",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Topolowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Torfowa",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Torowa",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Truskawkowa",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Trzcinowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Urocza",
+      "assignments": [
+        {
+          "area": "4",
+          "validFrom": "2026-04-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Usługowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Warzywnicza",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Wczasowa",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Wejherowska",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Wesoła",
+      "assignments": [
+        {
+          "area": "4",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Wędrowców",
+      "assignments": []
+    },
+    {
+      "name": "Widokowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Wiejska",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Wierzbowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Wiklinowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Willowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Wiśniowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Witolda Lutosławskiego",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Wodniaków",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Wodociągowa",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Wojciecha Kilara",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Wrzosowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Wspólna",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Zacisze",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Zagórska Droga",
+      "assignments": []
+    },
+    {
+      "name": "Zbigniewa Wodeckiego",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Zbożowa",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Zbychowska",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Zielarzy",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Zielna",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Zielona",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Zimorodka",
+      "assignments": []
+    },
+    {
+      "name": "Ziołowa",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Zuchów",
+      "assignments": [
+        {
+          "area": "3",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Zygmunta Noskowskiego",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Źródlana",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Żurawia",
+      "assignments": [
+        {
+          "area": "6",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Żwirowa",
+      "assignments": [
+        {
+          "area": "1",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Żytnia",
+      "assignments": [
+        {
+          "area": "5",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    },
+    {
+      "name": "Bezowa",
+      "assignments": [
+        {
+          "area": "2",
+          "validFrom": "2026-01-01",
+          "validTo": null
+        }
+      ]
+    }
+  ],
+  "collections": {
+    "1": {
+      "2026-01-02": [
+        "bio"
+      ],
+      "2026-01-03": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-01-10": [
+        "ashes"
+      ],
+      "2026-01-13": [
+        "green"
+      ],
+      "2026-01-15": [
+        "bio",
+        "paper"
+      ],
+      "2026-01-16": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-01-23": [
+        "ashes"
+      ],
+      "2026-01-24": [
+        "large"
+      ],
+      "2026-01-27": [
+        "green"
+      ],
+      "2026-01-28": [
+        "glass"
+      ],
+      "2026-01-29": [
+        "bio"
+      ],
+      "2026-01-30": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-02-06": [
+        "ashes"
+      ],
+      "2026-02-10": [
+        "green"
+      ],
+      "2026-02-12": [
+        "bio",
+        "paper"
+      ],
+      "2026-02-13": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-02-20": [
+        "ashes"
+      ],
+      "2026-02-24": [
+        "green"
+      ],
+      "2026-02-25": [
+        "glass"
+      ],
+      "2026-02-26": [
+        "bio"
+      ],
+      "2026-02-27": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-03-06": [
+        "ashes"
+      ],
+      "2026-03-10": [
+        "green"
+      ],
+      "2026-03-12": [
+        "bio",
+        "paper"
+      ],
+      "2026-03-13": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-03-20": [
+        "ashes"
+      ],
+      "2026-03-24": [
+        "green"
+      ],
+      "2026-03-25": [
+        "glass"
+      ],
+      "2026-03-26": [
+        "bio"
+      ],
+      "2026-03-27": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-04-03": [
+        "ashes"
+      ],
+      "2026-04-08": [
+        "green"
+      ],
+      "2026-04-10": [
+        "bio",
+        "paper"
+      ],
+      "2026-04-11": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-04-17": [
+        "ashes"
+      ],
+      "2026-04-18": [
+        "large"
+      ],
+      "2026-04-21": [
+        "green"
+      ],
+      "2026-04-22": [
+        "glass"
+      ],
+      "2026-04-23": [
+        "bio"
+      ],
+      "2026-04-24": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-05-05": [
+        "green"
+      ],
+      "2026-05-07": [
+        "bio",
+        "paper"
+      ],
+      "2026-05-08": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-05-19": [
+        "green"
+      ],
+      "2026-05-20": [
+        "glass"
+      ],
+      "2026-05-21": [
+        "bio"
+      ],
+      "2026-05-22": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-06-02": [
+        "green"
+      ],
+      "2026-06-05": [
+        "bio",
+        "paper"
+      ],
+      "2026-06-06": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-06-12": [
+        "ashes"
+      ],
+      "2026-06-16": [
+        "green"
+      ],
+      "2026-06-17": [
+        "glass"
+      ],
+      "2026-06-18": [
+        "bio"
+      ],
+      "2026-06-19": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-06-30": [
+        "green"
+      ],
+      "2026-07-02": [
+        "bio",
+        "paper"
+      ],
+      "2026-07-03": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-07-11": [
+        "large"
+      ],
+      "2026-07-14": [
+        "green"
+      ],
+      "2026-07-15": [
+        "glass"
+      ],
+      "2026-07-16": [
+        "bio"
+      ],
+      "2026-07-17": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-07-28": [
+        "green"
+      ],
+      "2026-07-30": [
+        "bio",
+        "paper"
+      ],
+      "2026-07-31": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-08-07": [
+        "ashes"
+      ],
+      "2026-08-11": [
+        "green"
+      ],
+      "2026-08-12": [
+        "glass"
+      ],
+      "2026-08-13": [
+        "bio"
+      ],
+      "2026-08-14": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-08-25": [
+        "green"
+      ],
+      "2026-08-27": [
+        "bio",
+        "paper"
+      ],
+      "2026-08-28": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-09-08": [
+        "green"
+      ],
+      "2026-09-09": [
+        "glass"
+      ],
+      "2026-09-10": [
+        "bio"
+      ],
+      "2026-09-11": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-09-22": [
+        "green"
+      ],
+      "2026-09-24": [
+        "bio",
+        "paper"
+      ],
+      "2026-09-25": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-10-02": [
+        "ashes"
+      ],
+      "2026-10-06": [
+        "green"
+      ],
+      "2026-10-07": [
+        "glass"
+      ],
+      "2026-10-08": [
+        "bio"
+      ],
+      "2026-10-09": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-10-10": [
+        "large"
+      ],
+      "2026-10-20": [
+        "green"
+      ],
+      "2026-10-22": [
+        "bio",
+        "paper"
+      ],
+      "2026-10-23": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-10-30": [
+        "ashes"
+      ],
+      "2026-11-03": [
+        "green"
+      ],
+      "2026-11-04": [
+        "glass"
+      ],
+      "2026-11-05": [
+        "bio"
+      ],
+      "2026-11-06": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-11-14": [
+        "ashes"
+      ],
+      "2026-11-17": [
+        "green"
+      ],
+      "2026-11-19": [
+        "bio",
+        "paper"
+      ],
+      "2026-11-20": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-11-27": [
+        "ashes"
+      ],
+      "2026-12-01": [
+        "green"
+      ],
+      "2026-12-02": [
+        "glass"
+      ],
+      "2026-12-03": [
+        "bio"
+      ],
+      "2026-12-04": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-12-11": [
+        "ashes"
+      ],
+      "2026-12-14": [
+        "green"
+      ],
+      "2026-12-16": [
+        "bio",
+        "paper"
+      ],
+      "2026-12-17": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-12-29": [
+        "green",
+        "ashes"
+      ],
+      "2026-12-30": [
+        "glass"
+      ],
+      "2026-12-31": [
+        "bio"
+      ]
+    },
+    "2": {
+      "2026-01-09": [
+        "ashes"
+      ],
+      "2026-01-12": [
+        "bio",
+        "paper"
+      ],
+      "2026-01-13": [
+        "green",
+        "plastic"
+      ],
+      "2026-01-14": [
+        "glass",
+        "mixed"
+      ],
+      "2026-01-22": [
+        "ashes"
+      ],
+      "2026-01-26": [
+        "bio"
+      ],
+      "2026-01-27": [
+        "green",
+        "plastic"
+      ],
+      "2026-01-28": [
+        "mixed"
+      ],
+      "2026-01-31": [
+        "large"
+      ],
+      "2026-02-05": [
+        "ashes"
+      ],
+      "2026-02-09": [
+        "bio",
+        "paper"
+      ],
+      "2026-02-10": [
+        "green",
+        "plastic"
+      ],
+      "2026-02-11": [
+        "glass",
+        "mixed"
+      ],
+      "2026-02-19": [
+        "ashes"
+      ],
+      "2026-02-23": [
+        "bio"
+      ],
+      "2026-02-24": [
+        "green",
+        "plastic"
+      ],
+      "2026-02-25": [
+        "mixed"
+      ],
+      "2026-03-05": [
+        "ashes"
+      ],
+      "2026-03-09": [
+        "bio",
+        "paper"
+      ],
+      "2026-03-10": [
+        "green",
+        "plastic"
+      ],
+      "2026-03-11": [
+        "glass",
+        "mixed"
+      ],
+      "2026-03-19": [
+        "ashes"
+      ],
+      "2026-03-23": [
+        "bio"
+      ],
+      "2026-03-24": [
+        "green",
+        "plastic"
+      ],
+      "2026-03-25": [
+        "mixed"
+      ],
+      "2026-04-02": [
+        "ashes"
+      ],
+      "2026-04-04": [
+        "large"
+      ],
+      "2026-04-07": [
+        "bio",
+        "paper"
+      ],
+      "2026-04-08": [
+        "green",
+        "plastic"
+      ],
+      "2026-04-09": [
+        "glass",
+        "mixed"
+      ],
+      "2026-04-16": [
+        "ashes"
+      ],
+      "2026-04-20": [
+        "bio"
+      ],
+      "2026-04-21": [
+        "green",
+        "plastic"
+      ],
+      "2026-04-22": [
+        "mixed"
+      ],
+      "2026-05-04": [
+        "bio",
+        "paper"
+      ],
+      "2026-05-05": [
+        "green",
+        "plastic"
+      ],
+      "2026-05-06": [
+        "glass",
+        "mixed"
+      ],
+      "2026-05-18": [
+        "bio"
+      ],
+      "2026-05-19": [
+        "green",
+        "plastic"
+      ],
+      "2026-05-20": [
+        "mixed"
+      ],
+      "2026-06-01": [
+        "bio",
+        "paper"
+      ],
+      "2026-06-02": [
+        "green",
+        "plastic"
+      ],
+      "2026-06-03": [
+        "glass",
+        "mixed"
+      ],
+      "2026-06-11": [
+        "ashes"
+      ],
+      "2026-06-15": [
+        "bio"
+      ],
+      "2026-06-16": [
+        "green",
+        "plastic"
+      ],
+      "2026-06-17": [
+        "mixed"
+      ],
+      "2026-06-29": [
+        "bio",
+        "paper"
+      ],
+      "2026-06-30": [
+        "green",
+        "plastic"
+      ],
+      "2026-07-01": [
+        "glass",
+        "mixed"
+      ],
+      "2026-07-04": [
+        "large"
+      ],
+      "2026-07-13": [
+        "bio"
+      ],
+      "2026-07-14": [
+        "green",
+        "plastic"
+      ],
+      "2026-07-15": [
+        "mixed"
+      ],
+      "2026-07-27": [
+        "bio",
+        "paper"
+      ],
+      "2026-07-28": [
+        "green",
+        "plastic"
+      ],
+      "2026-07-29": [
+        "glass",
+        "mixed"
+      ],
+      "2026-08-06": [
+        "ashes"
+      ],
+      "2026-08-10": [
+        "bio"
+      ],
+      "2026-08-11": [
+        "green",
+        "plastic"
+      ],
+      "2026-08-12": [
+        "mixed"
+      ],
+      "2026-08-24": [
+        "bio",
+        "paper"
+      ],
+      "2026-08-25": [
+        "green",
+        "plastic"
+      ],
+      "2026-08-26": [
+        "glass",
+        "mixed"
+      ],
+      "2026-09-07": [
+        "bio"
+      ],
+      "2026-09-08": [
+        "green",
+        "plastic"
+      ],
+      "2026-09-09": [
+        "mixed"
+      ],
+      "2026-09-21": [
+        "bio",
+        "paper"
+      ],
+      "2026-09-22": [
+        "green",
+        "plastic"
+      ],
+      "2026-09-23": [
+        "glass",
+        "mixed"
+      ],
+      "2026-10-01": [
+        "ashes"
+      ],
+      "2026-10-03": [
+        "large"
+      ],
+      "2026-10-05": [
+        "bio"
+      ],
+      "2026-10-06": [
+        "green",
+        "plastic"
+      ],
+      "2026-10-07": [
+        "mixed"
+      ],
+      "2026-10-19": [
+        "bio",
+        "paper"
+      ],
+      "2026-10-20": [
+        "green",
+        "plastic"
+      ],
+      "2026-10-21": [
+        "glass",
+        "mixed"
+      ],
+      "2026-10-29": [
+        "ashes"
+      ],
+      "2026-11-02": [
+        "bio"
+      ],
+      "2026-11-03": [
+        "green",
+        "plastic"
+      ],
+      "2026-11-04": [
+        "mixed"
+      ],
+      "2026-11-13": [
+        "ashes"
+      ],
+      "2026-11-16": [
+        "bio",
+        "paper"
+      ],
+      "2026-11-17": [
+        "green",
+        "plastic"
+      ],
+      "2026-11-18": [
+        "glass",
+        "mixed"
+      ],
+      "2026-11-26": [
+        "ashes"
+      ],
+      "2026-11-30": [
+        "bio"
+      ],
+      "2026-12-01": [
+        "green",
+        "plastic"
+      ],
+      "2026-12-02": [
+        "mixed"
+      ],
+      "2026-12-10": [
+        "ashes"
+      ],
+      "2026-12-12": [
+        "bio",
+        "paper"
+      ],
+      "2026-12-14": [
+        "green",
+        "plastic"
+      ],
+      "2026-12-15": [
+        "glass",
+        "mixed"
+      ],
+      "2026-12-22": [
+        "ashes"
+      ],
+      "2026-12-28": [
+        "bio"
+      ],
+      "2026-12-29": [
+        "green",
+        "plastic"
+      ],
+      "2026-12-30": [
+        "mixed"
+      ]
+    },
+    "3": {
+      "2026-01-03": [
+        "ashes"
+      ],
+      "2026-01-08": [
+        "glass"
+      ],
+      "2026-01-09": [
+        "green"
+      ],
+      "2026-01-10": [
+        "bio"
+      ],
+      "2026-01-14": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-01-16": [
+        "ashes"
+      ],
+      "2026-01-22": [
+        "green"
+      ],
+      "2026-01-23": [
+        "bio"
+      ],
+      "2026-01-26": [
+        "paper"
+      ],
+      "2026-01-28": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-01-30": [
+        "ashes"
+      ],
+      "2026-02-04": [
+        "glass"
+      ],
+      "2026-02-05": [
+        "green"
+      ],
+      "2026-02-06": [
+        "bio"
+      ],
+      "2026-02-11": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-02-13": [
+        "ashes"
+      ],
+      "2026-02-14": [
+        "large"
+      ],
+      "2026-02-19": [
+        "green"
+      ],
+      "2026-02-20": [
+        "bio"
+      ],
+      "2026-02-23": [
+        "paper"
+      ],
+      "2026-02-25": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-02-27": [
+        "ashes"
+      ],
+      "2026-03-04": [
+        "glass"
+      ],
+      "2026-03-05": [
+        "green"
+      ],
+      "2026-03-06": [
+        "bio"
+      ],
+      "2026-03-11": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-03-13": [
+        "ashes"
+      ],
+      "2026-03-19": [
+        "green"
+      ],
+      "2026-03-20": [
+        "bio"
+      ],
+      "2026-03-23": [
+        "paper"
+      ],
+      "2026-03-25": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-03-27": [
+        "ashes"
+      ],
+      "2026-04-01": [
+        "glass"
+      ],
+      "2026-04-02": [
+        "green"
+      ],
+      "2026-04-03": [
+        "bio"
+      ],
+      "2026-04-09": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-04-11": [
+        "ashes"
+      ],
+      "2026-04-16": [
+        "green"
+      ],
+      "2026-04-17": [
+        "bio"
+      ],
+      "2026-04-20": [
+        "paper"
+      ],
+      "2026-04-22": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-04-24": [
+        "ashes"
+      ],
+      "2026-04-28": [
+        "glass"
+      ],
+      "2026-04-29": [
+        "green"
+      ],
+      "2026-04-30": [
+        "bio"
+      ],
+      "2026-05-06": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-05-09": [
+        "large"
+      ],
+      "2026-05-14": [
+        "green"
+      ],
+      "2026-05-15": [
+        "bio"
+      ],
+      "2026-05-18": [
+        "paper"
+      ],
+      "2026-05-20": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-05-27": [
+        "glass"
+      ],
+      "2026-05-28": [
+        "green"
+      ],
+      "2026-05-29": [
+        "bio"
+      ],
+      "2026-06-03": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-06-11": [
+        "green"
+      ],
+      "2026-06-12": [
+        "bio"
+      ],
+      "2026-06-15": [
+        "paper"
+      ],
+      "2026-06-17": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-06-19": [
+        "ashes"
+      ],
+      "2026-06-24": [
+        "glass"
+      ],
+      "2026-06-25": [
+        "green"
+      ],
+      "2026-06-26": [
+        "bio"
+      ],
+      "2026-07-01": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-07-09": [
+        "green"
+      ],
+      "2026-07-10": [
+        "bio"
+      ],
+      "2026-07-13": [
+        "paper"
+      ],
+      "2026-07-15": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-07-22": [
+        "glass"
+      ],
+      "2026-07-23": [
+        "green"
+      ],
+      "2026-07-24": [
+        "bio"
+      ],
+      "2026-07-29": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-08-01": [
+        "large"
+      ],
+      "2026-08-06": [
+        "green"
+      ],
+      "2026-08-07": [
+        "bio"
+      ],
+      "2026-08-10": [
+        "paper"
+      ],
+      "2026-08-12": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-08-14": [
+        "ashes"
+      ],
+      "2026-08-19": [
+        "glass"
+      ],
+      "2026-08-20": [
+        "green"
+      ],
+      "2026-08-21": [
+        "bio"
+      ],
+      "2026-08-26": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-09-03": [
+        "green"
+      ],
+      "2026-09-04": [
+        "bio"
+      ],
+      "2026-09-07": [
+        "paper"
+      ],
+      "2026-09-09": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-09-16": [
+        "glass"
+      ],
+      "2026-09-17": [
+        "green"
+      ],
+      "2026-09-18": [
+        "bio"
+      ],
+      "2026-09-23": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-10-01": [
+        "green"
+      ],
+      "2026-10-02": [
+        "bio"
+      ],
+      "2026-10-05": [
+        "paper"
+      ],
+      "2026-10-07": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-10-09": [
+        "ashes"
+      ],
+      "2026-10-14": [
+        "glass"
+      ],
+      "2026-10-15": [
+        "green"
+      ],
+      "2026-10-16": [
+        "bio"
+      ],
+      "2026-10-21": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-10-29": [
+        "green"
+      ],
+      "2026-10-30": [
+        "bio"
+      ],
+      "2026-11-02": [
+        "paper"
+      ],
+      "2026-11-04": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-11-06": [
+        "ashes"
+      ],
+      "2026-11-07": [
+        "large"
+      ],
+      "2026-11-12": [
+        "glass"
+      ],
+      "2026-11-13": [
+        "green"
+      ],
+      "2026-11-14": [
+        "bio"
+      ],
+      "2026-11-18": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-11-20": [
+        "ashes"
+      ],
+      "2026-11-26": [
+        "green"
+      ],
+      "2026-11-27": [
+        "bio"
+      ],
+      "2026-11-30": [
+        "paper"
+      ],
+      "2026-12-02": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-12-04": [
+        "ashes"
+      ],
+      "2026-12-09": [
+        "glass"
+      ],
+      "2026-12-10": [
+        "green"
+      ],
+      "2026-12-11": [
+        "bio"
+      ],
+      "2026-12-15": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-12-18": [
+        "ashes"
+      ],
+      "2026-12-21": [
+        "bio"
+      ],
+      "2026-12-22": [
+        "green"
+      ],
+      "2026-12-28": [
+        "paper"
+      ],
+      "2026-12-30": [
+        "plastic",
+        "mixed"
+      ]
+    },
+    "4": {
+      "2026-01-02": [
+        "mixed"
+      ],
+      "2026-01-03": [
+        "ashes"
+      ],
+      "2026-01-08": [
+        "glass"
+      ],
+      "2026-01-09": [
+        "bio",
+        "green"
+      ],
+      "2026-01-13": [
+        "plastic"
+      ],
+      "2026-01-15": [
+        "mixed"
+      ],
+      "2026-01-16": [
+        "ashes"
+      ],
+      "2026-01-22": [
+        "bio",
+        "green"
+      ],
+      "2026-01-26": [
+        "paper"
+      ],
+      "2026-01-27": [
+        "plastic"
+      ],
+      "2026-01-29": [
+        "mixed"
+      ],
+      "2026-01-30": [
+        "ashes"
+      ],
+      "2026-02-04": [
+        "glass"
+      ],
+      "2026-02-05": [
+        "bio",
+        "green"
+      ],
+      "2026-02-10": [
+        "plastic"
+      ],
+      "2026-02-12": [
+        "mixed"
+      ],
+      "2026-02-13": [
+        "ashes"
+      ],
+      "2026-02-14": [
+        "large"
+      ],
+      "2026-02-19": [
+        "bio",
+        "green"
+      ],
+      "2026-02-23": [
+        "paper"
+      ],
+      "2026-02-24": [
+        "plastic"
+      ],
+      "2026-02-26": [
+        "mixed"
+      ],
+      "2026-02-27": [
+        "ashes"
+      ],
+      "2026-03-04": [
+        "glass"
+      ],
+      "2026-03-05": [
+        "bio",
+        "green"
+      ],
+      "2026-03-10": [
+        "plastic"
+      ],
+      "2026-03-12": [
+        "mixed"
+      ],
+      "2026-03-13": [
+        "ashes"
+      ],
+      "2026-03-19": [
+        "bio",
+        "green"
+      ],
+      "2026-03-23": [
+        "paper"
+      ],
+      "2026-03-24": [
+        "plastic"
+      ],
+      "2026-03-26": [
+        "mixed"
+      ],
+      "2026-03-27": [
+        "ashes"
+      ],
+      "2026-04-01": [
+        "glass"
+      ],
+      "2026-04-02": [
+        "bio",
+        "green"
+      ],
+      "2026-04-08": [
+        "plastic"
+      ],
+      "2026-04-10": [
+        "mixed"
+      ],
+      "2026-04-11": [
+        "ashes"
+      ],
+      "2026-04-16": [
+        "bio",
+        "green"
+      ],
+      "2026-04-20": [
+        "paper"
+      ],
+      "2026-04-21": [
+        "plastic"
+      ],
+      "2026-04-23": [
+        "mixed"
+      ],
+      "2026-04-24": [
+        "ashes"
+      ],
+      "2026-04-28": [
+        "glass"
+      ],
+      "2026-04-29": [
+        "bio",
+        "green"
+      ],
+      "2026-05-05": [
+        "plastic"
+      ],
+      "2026-05-07": [
+        "mixed"
+      ],
+      "2026-05-14": [
+        "bio",
+        "green"
+      ],
+      "2026-05-18": [
+        "paper"
+      ],
+      "2026-05-19": [
+        "plastic"
+      ],
+      "2026-05-21": [
+        "mixed"
+      ],
+      "2026-05-27": [
+        "glass"
+      ],
+      "2026-05-28": [
+        "bio",
+        "green"
+      ],
+      "2026-06-02": [
+        "plastic"
+      ],
+      "2026-06-05": [
+        "mixed"
+      ],
+      "2026-06-11": [
+        "bio",
+        "green"
+      ],
+      "2026-06-13": [
+        "large"
+      ],
+      "2026-06-15": [
+        "paper"
+      ],
+      "2026-06-16": [
+        "plastic"
+      ],
+      "2026-06-18": [
+        "mixed"
+      ],
+      "2026-06-19": [
+        "ashes"
+      ],
+      "2026-06-24": [
+        "glass"
+      ],
+      "2026-06-25": [
+        "bio",
+        "green"
+      ],
+      "2026-06-30": [
+        "plastic"
+      ],
+      "2026-07-02": [
+        "mixed"
+      ],
+      "2026-07-09": [
+        "bio",
+        "green"
+      ],
+      "2026-07-13": [
+        "paper"
+      ],
+      "2026-07-14": [
+        "plastic"
+      ],
+      "2026-07-16": [
+        "mixed"
+      ],
+      "2026-07-22": [
+        "glass"
+      ],
+      "2026-07-23": [
+        "bio",
+        "green"
+      ],
+      "2026-07-28": [
+        "plastic"
+      ],
+      "2026-07-30": [
+        "mixed"
+      ],
+      "2026-08-06": [
+        "bio",
+        "green"
+      ],
+      "2026-08-10": [
+        "paper"
+      ],
+      "2026-08-11": [
+        "plastic"
+      ],
+      "2026-08-13": [
+        "mixed"
+      ],
+      "2026-08-14": [
+        "ashes"
+      ],
+      "2026-08-19": [
+        "glass"
+      ],
+      "2026-08-20": [
+        "bio",
+        "green"
+      ],
+      "2026-08-25": [
+        "plastic"
+      ],
+      "2026-08-27": [
+        "mixed"
+      ],
+      "2026-09-03": [
+        "bio",
+        "green"
+      ],
+      "2026-09-05": [
+        "large"
+      ],
+      "2026-09-07": [
+        "paper"
+      ],
+      "2026-09-08": [
+        "plastic"
+      ],
+      "2026-09-10": [
+        "mixed"
+      ],
+      "2026-09-16": [
+        "glass"
+      ],
+      "2026-09-17": [
+        "bio",
+        "green"
+      ],
+      "2026-09-22": [
+        "plastic"
+      ],
+      "2026-09-24": [
+        "mixed"
+      ],
+      "2026-10-01": [
+        "bio",
+        "green"
+      ],
+      "2026-10-05": [
+        "paper"
+      ],
+      "2026-10-06": [
+        "plastic"
+      ],
+      "2026-10-08": [
+        "mixed"
+      ],
+      "2026-10-09": [
+        "ashes"
+      ],
+      "2026-10-14": [
+        "glass"
+      ],
+      "2026-10-15": [
+        "bio",
+        "green"
+      ],
+      "2026-10-20": [
+        "plastic"
+      ],
+      "2026-10-22": [
+        "mixed"
+      ],
+      "2026-10-29": [
+        "bio",
+        "green"
+      ],
+      "2026-11-02": [
+        "paper"
+      ],
+      "2026-11-03": [
+        "plastic"
+      ],
+      "2026-11-05": [
+        "mixed"
+      ],
+      "2026-11-06": [
+        "ashes"
+      ],
+      "2026-11-12": [
+        "glass"
+      ],
+      "2026-11-13": [
+        "bio",
+        "green"
+      ],
+      "2026-11-17": [
+        "plastic"
+      ],
+      "2026-11-19": [
+        "mixed"
+      ],
+      "2026-11-20": [
+        "ashes"
+      ],
+      "2026-11-26": [
+        "bio",
+        "green"
+      ],
+      "2026-11-30": [
+        "paper"
+      ],
+      "2026-12-01": [
+        "plastic"
+      ],
+      "2026-12-03": [
+        "mixed"
+      ],
+      "2026-12-04": [
+        "ashes"
+      ],
+      "2026-12-05": [
+        "large"
+      ],
+      "2026-12-09": [
+        "glass"
+      ],
+      "2026-12-10": [
+        "bio",
+        "green"
+      ],
+      "2026-12-14": [
+        "plastic"
+      ],
+      "2026-12-16": [
+        "mixed"
+      ],
+      "2026-12-18": [
+        "ashes"
+      ],
+      "2026-12-22": [
+        "bio",
+        "green"
+      ],
+      "2026-12-28": [
+        "paper"
+      ],
+      "2026-12-29": [
+        "plastic"
+      ],
+      "2026-12-31": [
+        "mixed"
+      ]
+    },
+    "5": {
+      "2026-01-02": [
+        "mixed"
+      ],
+      "2026-01-07": [
+        "green"
+      ],
+      "2026-01-09": [
+        "bio"
+      ],
+      "2026-01-10": [
+        "plastic",
+        "ashes"
+      ],
+      "2026-01-15": [
+        "mixed"
+      ],
+      "2026-01-20": [
+        "green"
+      ],
+      "2026-01-21": [
+        "glass"
+      ],
+      "2026-01-22": [
+        "bio",
+        "paper"
+      ],
+      "2026-01-23": [
+        "plastic",
+        "ashes"
+      ],
+      "2026-01-29": [
+        "mixed"
+      ],
+      "2026-02-03": [
+        "green"
+      ],
+      "2026-02-05": [
+        "bio"
+      ],
+      "2026-02-06": [
+        "plastic",
+        "ashes"
+      ],
+      "2026-02-12": [
+        "mixed"
+      ],
+      "2026-02-17": [
+        "green"
+      ],
+      "2026-02-18": [
+        "glass"
+      ],
+      "2026-02-19": [
+        "bio",
+        "paper"
+      ],
+      "2026-02-20": [
+        "plastic",
+        "ashes"
+      ],
+      "2026-02-26": [
+        "mixed"
+      ],
+      "2026-03-03": [
+        "green"
+      ],
+      "2026-03-05": [
+        "bio"
+      ],
+      "2026-03-06": [
+        "plastic",
+        "ashes"
+      ],
+      "2026-03-12": [
+        "mixed"
+      ],
+      "2026-03-14": [
+        "large"
+      ],
+      "2026-03-17": [
+        "green"
+      ],
+      "2026-03-18": [
+        "glass"
+      ],
+      "2026-03-19": [
+        "bio",
+        "paper"
+      ],
+      "2026-03-20": [
+        "plastic",
+        "ashes"
+      ],
+      "2026-03-26": [
+        "mixed"
+      ],
+      "2026-03-31": [
+        "green"
+      ],
+      "2026-04-02": [
+        "bio"
+      ],
+      "2026-04-03": [
+        "plastic",
+        "ashes"
+      ],
+      "2026-04-10": [
+        "mixed"
+      ],
+      "2026-04-14": [
+        "green"
+      ],
+      "2026-04-15": [
+        "glass"
+      ],
+      "2026-04-16": [
+        "bio",
+        "paper"
+      ],
+      "2026-04-17": [
+        "plastic",
+        "ashes"
+      ],
+      "2026-04-23": [
+        "mixed"
+      ],
+      "2026-04-27": [
+        "green"
+      ],
+      "2026-04-29": [
+        "bio"
+      ],
+      "2026-04-30": [
+        "plastic"
+      ],
+      "2026-05-07": [
+        "mixed"
+      ],
+      "2026-05-12": [
+        "green"
+      ],
+      "2026-05-13": [
+        "glass"
+      ],
+      "2026-05-14": [
+        "bio",
+        "paper"
+      ],
+      "2026-05-15": [
+        "plastic"
+      ],
+      "2026-05-16": [
+        "large"
+      ],
+      "2026-05-21": [
+        "mixed"
+      ],
+      "2026-05-26": [
+        "green"
+      ],
+      "2026-05-28": [
+        "bio"
+      ],
+      "2026-05-29": [
+        "plastic"
+      ],
+      "2026-06-05": [
+        "mixed"
+      ],
+      "2026-06-09": [
+        "green"
+      ],
+      "2026-06-10": [
+        "glass"
+      ],
+      "2026-06-11": [
+        "bio",
+        "paper"
+      ],
+      "2026-06-12": [
+        "plastic",
+        "ashes"
+      ],
+      "2026-06-18": [
+        "mixed"
+      ],
+      "2026-06-23": [
+        "green"
+      ],
+      "2026-06-25": [
+        "bio"
+      ],
+      "2026-06-26": [
+        "plastic"
+      ],
+      "2026-07-02": [
+        "mixed"
+      ],
+      "2026-07-07": [
+        "green"
+      ],
+      "2026-07-08": [
+        "glass"
+      ],
+      "2026-07-09": [
+        "bio",
+        "paper"
+      ],
+      "2026-07-10": [
+        "plastic"
+      ],
+      "2026-07-16": [
+        "mixed"
+      ],
+      "2026-07-21": [
+        "green"
+      ],
+      "2026-07-23": [
+        "bio"
+      ],
+      "2026-07-24": [
+        "plastic"
+      ],
+      "2026-07-30": [
+        "mixed"
+      ],
+      "2026-08-04": [
+        "green"
+      ],
+      "2026-08-05": [
+        "glass"
+      ],
+      "2026-08-06": [
+        "bio",
+        "paper"
+      ],
+      "2026-08-07": [
+        "plastic",
+        "ashes"
+      ],
+      "2026-08-08": [
+        "large"
+      ],
+      "2026-08-13": [
+        "mixed"
+      ],
+      "2026-08-18": [
+        "green"
+      ],
+      "2026-08-20": [
+        "bio"
+      ],
+      "2026-08-21": [
+        "plastic"
+      ],
+      "2026-08-27": [
+        "mixed"
+      ],
+      "2026-09-01": [
+        "green"
+      ],
+      "2026-09-02": [
+        "glass"
+      ],
+      "2026-09-03": [
+        "bio",
+        "paper"
+      ],
+      "2026-09-04": [
+        "plastic"
+      ],
+      "2026-09-10": [
+        "mixed"
+      ],
+      "2026-09-15": [
+        "green"
+      ],
+      "2026-09-17": [
+        "bio"
+      ],
+      "2026-09-18": [
+        "plastic"
+      ],
+      "2026-09-24": [
+        "mixed"
+      ],
+      "2026-09-29": [
+        "green"
+      ],
+      "2026-09-30": [
+        "glass"
+      ],
+      "2026-10-01": [
+        "bio",
+        "paper"
+      ],
+      "2026-10-02": [
+        "plastic",
+        "ashes"
+      ],
+      "2026-10-08": [
+        "mixed"
+      ],
+      "2026-10-13": [
+        "green"
+      ],
+      "2026-10-15": [
+        "bio"
+      ],
+      "2026-10-16": [
+        "plastic"
+      ],
+      "2026-10-22": [
+        "mixed"
+      ],
+      "2026-10-27": [
+        "green"
+      ],
+      "2026-10-28": [
+        "glass"
+      ],
+      "2026-10-29": [
+        "bio",
+        "paper"
+      ],
+      "2026-10-30": [
+        "plastic",
+        "ashes"
+      ],
+      "2026-11-05": [
+        "mixed"
+      ],
+      "2026-11-10": [
+        "green"
+      ],
+      "2026-11-13": [
+        "bio"
+      ],
+      "2026-11-14": [
+        "plastic",
+        "ashes"
+      ],
+      "2026-11-19": [
+        "mixed"
+      ],
+      "2026-11-21": [
+        "large"
+      ],
+      "2026-11-24": [
+        "green"
+      ],
+      "2026-11-25": [
+        "glass"
+      ],
+      "2026-11-26": [
+        "bio",
+        "paper"
+      ],
+      "2026-11-27": [
+        "plastic",
+        "ashes"
+      ],
+      "2026-12-03": [
+        "mixed"
+      ],
+      "2026-12-08": [
+        "green"
+      ],
+      "2026-12-10": [
+        "bio"
+      ],
+      "2026-12-11": [
+        "plastic",
+        "ashes"
+      ],
+      "2026-12-16": [
+        "mixed"
+      ],
+      "2026-12-19": [
+        "green"
+      ],
+      "2026-12-21": [
+        "glass"
+      ],
+      "2026-12-22": [
+        "bio",
+        "paper"
+      ],
+      "2026-12-23": [
+        "plastic"
+      ],
+      "2026-12-29": [
+        "ashes"
+      ],
+      "2026-12-31": [
+        "mixed"
+      ]
+    },
+    "6": {
+      "2026-01-05": [
+        "bio"
+      ],
+      "2026-01-07": [
+        "green",
+        "plastic"
+      ],
+      "2026-01-08": [
+        "mixed"
+      ],
+      "2026-01-09": [
+        "ashes"
+      ],
+      "2026-01-19": [
+        "bio",
+        "paper"
+      ],
+      "2026-01-20": [
+        "green",
+        "plastic"
+      ],
+      "2026-01-21": [
+        "glass",
+        "mixed"
+      ],
+      "2026-01-22": [
+        "ashes"
+      ],
+      "2026-02-02": [
+        "bio"
+      ],
+      "2026-02-03": [
+        "green",
+        "plastic"
+      ],
+      "2026-02-04": [
+        "mixed"
+      ],
+      "2026-02-05": [
+        "ashes"
+      ],
+      "2026-02-16": [
+        "bio",
+        "paper"
+      ],
+      "2026-02-17": [
+        "green",
+        "plastic"
+      ],
+      "2026-02-18": [
+        "glass",
+        "mixed"
+      ],
+      "2026-02-19": [
+        "ashes"
+      ],
+      "2026-03-02": [
+        "bio"
+      ],
+      "2026-03-03": [
+        "green",
+        "plastic"
+      ],
+      "2026-03-04": [
+        "mixed"
+      ],
+      "2026-03-05": [
+        "ashes"
+      ],
+      "2026-03-16": [
+        "bio",
+        "paper"
+      ],
+      "2026-03-17": [
+        "green",
+        "plastic"
+      ],
+      "2026-03-18": [
+        "glass",
+        "mixed"
+      ],
+      "2026-03-19": [
+        "ashes"
+      ],
+      "2026-03-21": [
+        "large"
+      ],
+      "2026-03-30": [
+        "bio"
+      ],
+      "2026-03-31": [
+        "green",
+        "plastic"
+      ],
+      "2026-04-01": [
+        "mixed"
+      ],
+      "2026-04-02": [
+        "ashes"
+      ],
+      "2026-04-13": [
+        "bio",
+        "paper"
+      ],
+      "2026-04-14": [
+        "green",
+        "plastic"
+      ],
+      "2026-04-15": [
+        "glass",
+        "mixed"
+      ],
+      "2026-04-16": [
+        "ashes"
+      ],
+      "2026-04-25": [
+        "bio"
+      ],
+      "2026-04-27": [
+        "green",
+        "plastic"
+      ],
+      "2026-04-28": [
+        "mixed"
+      ],
+      "2026-05-11": [
+        "bio",
+        "paper"
+      ],
+      "2026-05-12": [
+        "green",
+        "plastic"
+      ],
+      "2026-05-13": [
+        "glass",
+        "mixed"
+      ],
+      "2026-05-25": [
+        "bio"
+      ],
+      "2026-05-26": [
+        "green",
+        "plastic"
+      ],
+      "2026-05-27": [
+        "mixed"
+      ],
+      "2026-06-08": [
+        "bio",
+        "paper"
+      ],
+      "2026-06-09": [
+        "green",
+        "plastic"
+      ],
+      "2026-06-10": [
+        "glass",
+        "mixed"
+      ],
+      "2026-06-11": [
+        "ashes"
+      ],
+      "2026-06-20": [
+        "large"
+      ],
+      "2026-06-22": [
+        "bio"
+      ],
+      "2026-06-23": [
+        "green",
+        "plastic"
+      ],
+      "2026-06-24": [
+        "mixed"
+      ],
+      "2026-07-06": [
+        "bio",
+        "paper"
+      ],
+      "2026-07-07": [
+        "green",
+        "plastic"
+      ],
+      "2026-07-08": [
+        "glass",
+        "mixed"
+      ],
+      "2026-07-20": [
+        "bio"
+      ],
+      "2026-07-21": [
+        "green",
+        "plastic"
+      ],
+      "2026-07-22": [
+        "mixed"
+      ],
+      "2026-08-03": [
+        "bio",
+        "paper"
+      ],
+      "2026-08-04": [
+        "green",
+        "plastic"
+      ],
+      "2026-08-05": [
+        "glass",
+        "mixed"
+      ],
+      "2026-08-06": [
+        "ashes"
+      ],
+      "2026-08-17": [
+        "bio"
+      ],
+      "2026-08-18": [
+        "green",
+        "plastic"
+      ],
+      "2026-08-19": [
+        "mixed"
+      ],
+      "2026-08-31": [
+        "bio",
+        "paper"
+      ],
+      "2026-09-01": [
+        "green",
+        "plastic"
+      ],
+      "2026-09-02": [
+        "glass",
+        "mixed"
+      ],
+      "2026-09-12": [
+        "large"
+      ],
+      "2026-09-14": [
+        "bio"
+      ],
+      "2026-09-15": [
+        "green",
+        "plastic"
+      ],
+      "2026-09-16": [
+        "mixed"
+      ],
+      "2026-09-28": [
+        "bio",
+        "paper"
+      ],
+      "2026-09-29": [
+        "green",
+        "plastic"
+      ],
+      "2026-09-30": [
+        "glass",
+        "mixed"
+      ],
+      "2026-10-01": [
+        "ashes"
+      ],
+      "2026-10-12": [
+        "bio"
+      ],
+      "2026-10-13": [
+        "green",
+        "plastic"
+      ],
+      "2026-10-14": [
+        "mixed"
+      ],
+      "2026-10-26": [
+        "bio",
+        "paper"
+      ],
+      "2026-10-27": [
+        "green",
+        "plastic"
+      ],
+      "2026-10-28": [
+        "glass",
+        "mixed"
+      ],
+      "2026-10-29": [
+        "ashes"
+      ],
+      "2026-11-09": [
+        "bio"
+      ],
+      "2026-11-10": [
+        "green",
+        "plastic"
+      ],
+      "2026-11-12": [
+        "mixed"
+      ],
+      "2026-11-13": [
+        "ashes"
+      ],
+      "2026-11-23": [
+        "bio",
+        "paper"
+      ],
+      "2026-11-24": [
+        "green",
+        "plastic"
+      ],
+      "2026-11-25": [
+        "glass",
+        "mixed"
+      ],
+      "2026-11-26": [
+        "ashes"
+      ],
+      "2026-11-28": [
+        "large"
+      ],
+      "2026-12-07": [
+        "bio"
+      ],
+      "2026-12-08": [
+        "green",
+        "plastic"
+      ],
+      "2026-12-09": [
+        "mixed"
+      ],
+      "2026-12-10": [
+        "ashes"
+      ],
+      "2026-12-18": [
+        "bio",
+        "paper"
+      ],
+      "2026-12-19": [
+        "green",
+        "plastic"
+      ],
+      "2026-12-21": [
+        "glass"
+      ],
+      "2026-12-22": [
+        "ashes"
+      ],
+      "2026-12-23": [
+        "mixed"
+      ]
+    },
+    "multi": {
+      "2026-01-02": [
+        "bio",
+        "paper"
+      ],
+      "2026-01-03": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-01-05": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-01-07": [
+        "plastic"
+      ],
+      "2026-01-08": [
+        "glass",
+        "mixed"
+      ],
+      "2026-01-09": [
+        "bio",
+        "paper"
+      ],
+      "2026-01-10": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-01-12": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-01-13": [
+        "green",
+        "plastic"
+      ],
+      "2026-01-14": [
+        "mixed"
+      ],
+      "2026-01-15": [
+        "bio",
+        "paper"
+      ],
+      "2026-01-16": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-01-17": [
+        "large"
+      ],
+      "2026-01-19": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-01-20": [
+        "plastic"
+      ],
+      "2026-01-21": [
+        "glass",
+        "mixed"
+      ],
+      "2026-01-22": [
+        "bio",
+        "paper"
+      ],
+      "2026-01-23": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-01-26": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-01-27": [
+        "green",
+        "plastic"
+      ],
+      "2026-01-28": [
+        "mixed"
+      ],
+      "2026-01-29": [
+        "bio",
+        "paper"
+      ],
+      "2026-01-30": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-02-02": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-02-03": [
+        "plastic"
+      ],
+      "2026-02-04": [
+        "glass",
+        "mixed"
+      ],
+      "2026-02-05": [
+        "bio",
+        "paper"
+      ],
+      "2026-02-06": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-02-07": [
+        "large"
+      ],
+      "2026-02-09": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-02-10": [
+        "green",
+        "plastic"
+      ],
+      "2026-02-11": [
+        "mixed"
+      ],
+      "2026-02-12": [
+        "bio",
+        "paper"
+      ],
+      "2026-02-13": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-02-16": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-02-17": [
+        "plastic"
+      ],
+      "2026-02-18": [
+        "glass",
+        "mixed"
+      ],
+      "2026-02-19": [
+        "bio",
+        "paper"
+      ],
+      "2026-02-20": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-02-23": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-02-24": [
+        "green",
+        "plastic"
+      ],
+      "2026-02-25": [
+        "mixed"
+      ],
+      "2026-02-26": [
+        "bio",
+        "paper"
+      ],
+      "2026-02-27": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-03-02": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-03-03": [
+        "plastic"
+      ],
+      "2026-03-04": [
+        "glass",
+        "mixed"
+      ],
+      "2026-03-05": [
+        "bio",
+        "paper"
+      ],
+      "2026-03-06": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-03-07": [
+        "large"
+      ],
+      "2026-03-09": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-03-10": [
+        "green",
+        "plastic"
+      ],
+      "2026-03-11": [
+        "mixed"
+      ],
+      "2026-03-12": [
+        "bio",
+        "paper"
+      ],
+      "2026-03-13": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-03-16": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-03-17": [
+        "plastic"
+      ],
+      "2026-03-18": [
+        "glass",
+        "mixed"
+      ],
+      "2026-03-19": [
+        "bio",
+        "paper"
+      ],
+      "2026-03-20": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-03-23": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-03-24": [
+        "green",
+        "plastic"
+      ],
+      "2026-03-25": [
+        "mixed"
+      ],
+      "2026-03-26": [
+        "bio",
+        "paper"
+      ],
+      "2026-03-27": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-03-30": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-03-31": [
+        "plastic"
+      ],
+      "2026-04-01": [
+        "glass",
+        "mixed"
+      ],
+      "2026-04-02": [
+        "bio",
+        "paper"
+      ],
+      "2026-04-03": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-04-04": [
+        "large"
+      ],
+      "2026-04-07": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-04-08": [
+        "green",
+        "plastic"
+      ],
+      "2026-04-09": [
+        "mixed"
+      ],
+      "2026-04-10": [
+        "bio",
+        "paper"
+      ],
+      "2026-04-11": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-04-13": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-04-14": [
+        "plastic"
+      ],
+      "2026-04-15": [
+        "glass",
+        "mixed"
+      ],
+      "2026-04-16": [
+        "bio",
+        "paper"
+      ],
+      "2026-04-17": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-04-20": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-04-21": [
+        "green",
+        "plastic"
+      ],
+      "2026-04-22": [
+        "mixed"
+      ],
+      "2026-04-23": [
+        "bio",
+        "paper"
+      ],
+      "2026-04-24": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-04-25": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-04-27": [
+        "plastic"
+      ],
+      "2026-04-28": [
+        "glass",
+        "mixed"
+      ],
+      "2026-04-29": [
+        "bio",
+        "paper"
+      ],
+      "2026-04-30": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-05-04": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-05-05": [
+        "green",
+        "plastic"
+      ],
+      "2026-05-06": [
+        "mixed"
+      ],
+      "2026-05-07": [
+        "bio",
+        "paper"
+      ],
+      "2026-05-08": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-05-09": [
+        "large"
+      ],
+      "2026-05-11": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-05-12": [
+        "plastic"
+      ],
+      "2026-05-13": [
+        "glass",
+        "mixed"
+      ],
+      "2026-05-14": [
+        "bio",
+        "paper"
+      ],
+      "2026-05-15": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-05-18": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-05-19": [
+        "green",
+        "plastic"
+      ],
+      "2026-05-20": [
+        "mixed"
+      ],
+      "2026-05-21": [
+        "bio",
+        "paper"
+      ],
+      "2026-05-22": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-05-25": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-05-26": [
+        "plastic"
+      ],
+      "2026-05-27": [
+        "glass",
+        "mixed"
+      ],
+      "2026-05-28": [
+        "bio",
+        "paper"
+      ],
+      "2026-05-29": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-06-01": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-06-02": [
+        "green",
+        "plastic"
+      ],
+      "2026-06-03": [
+        "mixed"
+      ],
+      "2026-06-05": [
+        "bio",
+        "paper"
+      ],
+      "2026-06-06": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-06-08": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-06-09": [
+        "plastic"
+      ],
+      "2026-06-10": [
+        "glass",
+        "mixed"
+      ],
+      "2026-06-11": [
+        "bio",
+        "paper"
+      ],
+      "2026-06-12": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-06-13": [
+        "large"
+      ],
+      "2026-06-15": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-06-16": [
+        "green",
+        "plastic"
+      ],
+      "2026-06-17": [
+        "mixed"
+      ],
+      "2026-06-18": [
+        "bio",
+        "paper"
+      ],
+      "2026-06-19": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-06-22": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-06-23": [
+        "plastic"
+      ],
+      "2026-06-24": [
+        "glass",
+        "mixed"
+      ],
+      "2026-06-25": [
+        "bio",
+        "paper"
+      ],
+      "2026-06-26": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-06-29": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-06-30": [
+        "green",
+        "plastic"
+      ],
+      "2026-07-01": [
+        "mixed"
+      ],
+      "2026-07-02": [
+        "bio",
+        "paper"
+      ],
+      "2026-07-03": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-07-04": [
+        "large"
+      ],
+      "2026-07-06": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-07-07": [
+        "plastic"
+      ],
+      "2026-07-08": [
+        "glass",
+        "mixed"
+      ],
+      "2026-07-09": [
+        "bio",
+        "paper"
+      ],
+      "2026-07-10": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-07-13": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-07-14": [
+        "green",
+        "plastic"
+      ],
+      "2026-07-15": [
+        "mixed"
+      ],
+      "2026-07-16": [
+        "bio",
+        "paper"
+      ],
+      "2026-07-17": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-07-20": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-07-21": [
+        "plastic"
+      ],
+      "2026-07-22": [
+        "glass",
+        "mixed"
+      ],
+      "2026-07-23": [
+        "bio",
+        "paper"
+      ],
+      "2026-07-24": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-07-27": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-07-28": [
+        "green",
+        "plastic"
+      ],
+      "2026-07-29": [
+        "mixed"
+      ],
+      "2026-07-30": [
+        "bio",
+        "paper"
+      ],
+      "2026-07-31": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-08-01": [
+        "large"
+      ],
+      "2026-08-03": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-08-04": [
+        "plastic"
+      ],
+      "2026-08-05": [
+        "glass",
+        "mixed"
+      ],
+      "2026-08-06": [
+        "bio",
+        "paper"
+      ],
+      "2026-08-07": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-08-10": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-08-11": [
+        "green",
+        "plastic"
+      ],
+      "2026-08-12": [
+        "mixed"
+      ],
+      "2026-08-13": [
+        "bio",
+        "paper"
+      ],
+      "2026-08-14": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-08-17": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-08-18": [
+        "plastic"
+      ],
+      "2026-08-19": [
+        "glass",
+        "mixed"
+      ],
+      "2026-08-20": [
+        "bio",
+        "paper"
+      ],
+      "2026-08-21": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-08-24": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-08-25": [
+        "green",
+        "plastic"
+      ],
+      "2026-08-26": [
+        "mixed"
+      ],
+      "2026-08-27": [
+        "bio",
+        "paper"
+      ],
+      "2026-08-28": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-08-31": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-09-01": [
+        "plastic"
+      ],
+      "2026-09-02": [
+        "glass",
+        "mixed"
+      ],
+      "2026-09-03": [
+        "bio",
+        "paper"
+      ],
+      "2026-09-04": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-09-05": [
+        "large"
+      ],
+      "2026-09-07": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-09-08": [
+        "green",
+        "plastic"
+      ],
+      "2026-09-09": [
+        "mixed"
+      ],
+      "2026-09-10": [
+        "bio",
+        "paper"
+      ],
+      "2026-09-11": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-09-14": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-09-15": [
+        "plastic"
+      ],
+      "2026-09-16": [
+        "glass",
+        "mixed"
+      ],
+      "2026-09-17": [
+        "bio",
+        "paper"
+      ],
+      "2026-09-18": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-09-21": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-09-22": [
+        "green",
+        "plastic"
+      ],
+      "2026-09-23": [
+        "mixed"
+      ],
+      "2026-09-24": [
+        "bio",
+        "paper"
+      ],
+      "2026-09-25": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-09-28": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-09-29": [
+        "plastic"
+      ],
+      "2026-09-30": [
+        "glass",
+        "mixed"
+      ],
+      "2026-10-01": [
+        "bio",
+        "paper"
+      ],
+      "2026-10-02": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-10-03": [
+        "large"
+      ],
+      "2026-10-05": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-10-06": [
+        "green",
+        "plastic"
+      ],
+      "2026-10-07": [
+        "mixed"
+      ],
+      "2026-10-08": [
+        "bio",
+        "paper"
+      ],
+      "2026-10-09": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-10-12": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-10-13": [
+        "plastic"
+      ],
+      "2026-10-14": [
+        "glass",
+        "mixed"
+      ],
+      "2026-10-15": [
+        "bio",
+        "paper"
+      ],
+      "2026-10-16": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-10-19": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-10-20": [
+        "green",
+        "plastic"
+      ],
+      "2026-10-21": [
+        "mixed"
+      ],
+      "2026-10-22": [
+        "bio",
+        "paper"
+      ],
+      "2026-10-23": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-10-26": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-10-27": [
+        "plastic"
+      ],
+      "2026-10-28": [
+        "glass",
+        "mixed"
+      ],
+      "2026-10-29": [
+        "bio",
+        "paper"
+      ],
+      "2026-10-30": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-11-02": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-11-03": [
+        "green",
+        "plastic"
+      ],
+      "2026-11-04": [
+        "mixed"
+      ],
+      "2026-11-05": [
+        "bio",
+        "paper"
+      ],
+      "2026-11-06": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-11-07": [
+        "large"
+      ],
+      "2026-11-09": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-11-10": [
+        "plastic"
+      ],
+      "2026-11-12": [
+        "glass",
+        "mixed"
+      ],
+      "2026-11-13": [
+        "bio",
+        "paper"
+      ],
+      "2026-11-14": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-11-16": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-11-17": [
+        "green",
+        "plastic"
+      ],
+      "2026-11-18": [
+        "mixed"
+      ],
+      "2026-11-19": [
+        "bio",
+        "paper"
+      ],
+      "2026-11-20": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-11-23": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-11-24": [
+        "plastic"
+      ],
+      "2026-11-25": [
+        "glass",
+        "mixed"
+      ],
+      "2026-11-26": [
+        "bio",
+        "paper"
+      ],
+      "2026-11-27": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-11-30": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-12-01": [
+        "green",
+        "plastic"
+      ],
+      "2026-12-02": [
+        "mixed"
+      ],
+      "2026-12-03": [
+        "bio",
+        "paper"
+      ],
+      "2026-12-04": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-12-05": [
+        "large"
+      ],
+      "2026-12-07": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-12-08": [
+        "plastic"
+      ],
+      "2026-12-09": [
+        "glass",
+        "mixed"
+      ],
+      "2026-12-10": [
+        "bio",
+        "paper"
+      ],
+      "2026-12-11": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-12-12": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-12-14": [
+        "green",
+        "plastic"
+      ],
+      "2026-12-15": [
+        "mixed"
+      ],
+      "2026-12-16": [
+        "bio",
+        "paper"
+      ],
+      "2026-12-17": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-12-18": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-12-19": [
+        "plastic"
+      ],
+      "2026-12-21": [
+        "glass",
+        "mixed"
+      ],
+      "2026-12-22": [
+        "bio",
+        "paper"
+      ],
+      "2026-12-23": [
+        "plastic",
+        "mixed"
+      ],
+      "2026-12-28": [
+        "bio",
+        "paper",
+        "mixed"
+      ],
+      "2026-12-29": [
+        "green",
+        "plastic"
+      ],
+      "2026-12-30": [
+        "mixed"
+      ],
+      "2026-12-31": [
+        "bio",
+        "paper"
+      ]
+    }
+  }
+}
