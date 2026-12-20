@@ -6,8 +6,14 @@ public static class PolishText
     private static readonly string[] Weekdays =
         ["niedziela", "poniedziałek", "wtorek", "środa", "czwartek", "piątek", "sobota"];
 
+    private static readonly string[] Months =
+        ["Styczeń", "Luty", "Marzec", "Kwiecień", "Maj", "Czerwiec", "Lipiec", "Sierpień", "Wrzesień", "Październik", "Listopad", "Grudzień"];
+
     private static readonly string[] MonthsGenitive =
         ["stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca", "lipca", "sierpnia", "września", "października", "listopada", "grudnia"];
+
+    /// <summary>Monday first, as in the official calendar.</summary>
+    public static IReadOnlyList<string> ShortWeekdays { get; } = ["pn", "wt", "śr", "cz", "pt", "so", "nd"];
 
     public static string Name(WasteType type) => type switch
     {
@@ -33,6 +39,9 @@ public static class PolishText
     /// <summary>"niedziela, 20 grudnia"</summary>
     public static string LongDate(DateOnly date) =>
         $"{Weekdays[(int)date.DayOfWeek]}, {date.Day} {MonthsGenitive[date.Month - 1]}";
+
+    /// <summary>"Grudzień 2026"</summary>
+    public static string Month(DateOnly month) => $"{Months[month.Month - 1]} {month.Year}";
 
     /// <summary>"Dziś", "Pojutrze", "Za 5 dni", "3 dni temu"</summary>
     public static string RelativeDay(DateOnly date, DateOnly today) => (date.DayNumber - today.DayNumber) switch

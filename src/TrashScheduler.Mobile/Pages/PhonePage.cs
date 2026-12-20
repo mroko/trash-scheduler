@@ -33,7 +33,7 @@ public sealed class PhonePage() : LivePage("Telefon")
         var log = AppServices.State.Read().Log;
 
         Body.Add(Text("Diagnostyka", 20, bold: true));
-        Body.Add(Text("Następne przypomnienie: " + NextReminder(settings)));
+        Body.Add(Text("Następne przypomnienie: " + NextReminder()));
         Body.Add(Text($"Harmonogram pobrany: {Time(download.LastSuccess)}"));
         if (download.LastError is not null)
             Body.Add(Text($"Ostatnia próba {Time(download.LastAttempt)} nieudana: {download.LastError}"));
@@ -52,11 +52,8 @@ public sealed class PhonePage() : LivePage("Telefon")
         Body.Add(Text($"Wersja {AppInfo.VersionString}", 13));
     }
 
-    private static string NextReminder(AppSettings settings) =>
-        AppServices.Engine.Calendar() is { } calendar
-        && ReminderPlanner.Upcoming(calendar, settings.Reminders, DateTimeOffset.UtcNow, 1) is [var next]
-            ? $"{Time(next.FireAt)}, {PolishText.Names(next.Collection.Types)}"
-            : "brak";
+    private static string NextReminder() =>
+        AppServices.Engine.Next() is ({ } next, _) ? $"{Time(next.FireAt)}, {PolishText.Names(next.Collection.Types)}" : "brak";
 
     private async Task TestReminder()
     {

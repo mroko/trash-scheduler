@@ -10,7 +10,8 @@ public interface IAlarms
 public interface INotifications
 {
     /// <summary>False when the phone does not allow the app to show notifications.</summary>
-    bool ShowReminder(Collection collection, string text);
+    /// <param name="colours">One for each waste type in the text.</param>
+    bool ShowReminder(string text, IReadOnlyList<string> colours);
 
     bool ShowInfo(InfoKind kind, string title, string text);
 }
@@ -36,6 +37,16 @@ public sealed class ReminderEngine(
 
     /// <summary>The schedule for the user's area, or null before setup or the first download.</summary>
     public CollectionCalendar? Calendar() => Calendar(settingsFile.Read());
+
+    /// <summary>The next reminder and the colours it will have, or null when there is none.</summary>
+    public (Reminder Reminder, IReadOnlyList<string> Colours)? Next()
+    {
+        var settings = settingsFile.Read();
+        return Calendar(settings) is { } calendar
+            && ReminderPlanner.Upcoming(calendar, settings.Reminders, time.GetUtcNow(), 1) is [var next]
+                ? (next, Colours(next, settings))
+                : null;
+    }
 
     /// <summary>Stores new settings. A changed reminder may be shown again for the same collection.</summary>
     public void Save(AppSettings settings)
@@ -83,7 +94,7 @@ public sealed class ReminderEngine(
     {
         if (ReminderPlanner.Due(calendar, settings.Reminders, now) is not { } due || state.LastReminderFor == due.Collection.Date)
             return state;
-        if (!notifications.ShowReminder(due.Collection, PolishText.Notification(due.Collection, Today(now))))
+        if (!notifications.ShowReminder(PolishText.Notification(due.Collection, Today(now)), Colours(due, settings)))
             return state;
 
         var entry = new ReminderLogEntry(due.Collection.Date, due.FireAt, now, trigger);
@@ -139,6 +150,9 @@ public sealed class ReminderEngine(
         const string text = "Nowy harmonogram wymaga nowszej wersji aplikacji. Do tego czasu używane są ostatnie dane.";
         return state with { UpdateWarningShown = notifications.ShowInfo(InfoKind.AppOutdated, "Zaktualizuj aplikację", text) };
     }
+
+    private static IReadOnlyList<string> Colours(Reminder reminder, AppSettings settings) =>
+        reminder.Collection.Types.Select(t => WasteColours.Of(settings.Colours, t)).ToList();
 
     private static DateOnly Today(DateTimeOffset now) => DateOnly.FromDateTime(RedaTime.ToLocal(now));
 }

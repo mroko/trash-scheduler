@@ -6,16 +6,17 @@ public partial class App : Application
 {
     private static readonly TimeSpan DownloadAgainAfter = TimeSpan.FromHours(6);
 
-    public App() => InitializeComponent();
+    public App()
+    {
+        InitializeComponent();
+        Routing.RegisterRoute("setup", typeof(SetupPage));
+        Routing.RegisterRoute("phone", typeof(PhonePage));
+    }
 
     protected override Window CreateWindow(IActivationState? activationState)
     {
-        var tabs = new TabBar();
-        tabs.Items.Add(new ShellContent { Title = "Odbiory", Route = "home", ContentTemplate = new DataTemplate(typeof(HomePage)) });
-        tabs.Items.Add(new ShellContent { Title = "Ustawienia", Route = "setup", ContentTemplate = new DataTemplate(typeof(SetupPage)) });
-        tabs.Items.Add(new ShellContent { Title = "Telefon", Route = "phone", ContentTemplate = new DataTemplate(typeof(PhonePage)) });
-
-        var window = new Window(new Shell { Items = { tabs } });
+        var home = new ShellContent { Title = "Odbiory", Route = "home", ContentTemplate = new DataTemplate(typeof(HomePage)) };
+        var window = new Window(new Shell { FlyoutBehavior = FlyoutBehavior.Disabled, Items = { home } });
         // Unlike Resumed, also raised after a system dialog that did not hide the app completely
         window.Activated += (_, _) => Opened();
         return window;

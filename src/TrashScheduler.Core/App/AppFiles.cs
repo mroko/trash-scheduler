@@ -20,8 +20,12 @@ public sealed record AppSettings
     public bool UseTestData { get; set; }
 }
 
+/// <summary>All colours are written as #RRGGBB.</summary>
 public static class WasteColours
 {
+    private const string Black = "#000000";
+    private const string White = "#FFFFFF";
+
     /// <summary>The colours of the official calendar.</summary>
     public static IReadOnlyDictionary<WasteType, string> Default { get; } = new Dictionary<WasteType, string>
     {
@@ -34,6 +38,31 @@ public static class WasteColours
         [WasteType.Glass] = "#00B050",
         [WasteType.Mixed] = "#000000",
     };
+
+    public static string Of(IReadOnlyDictionary<WasteType, string> colours, WasteType type) =>
+        colours.GetValueOrDefault(type, Default[type]);
+
+    /// <summary>Black or white, whichever is easier to read on this background.</summary>
+    public static string TextOn(string background) =>
+        Contrast(background, Black) >= Contrast(background, White) ? Black : White;
+
+    /// <summary>Contrast ratio as defined by WCAG, from 1 to 21.</summary>
+    public static double Contrast(string first, string second)
+    {
+        var (a, b) = (Luminance(first), Luminance(second));
+        return (Math.Max(a, b) + 0.05) / (Math.Min(a, b) + 0.05);
+    }
+
+    private static double Luminance(string colour)
+    {
+        return 0.2126 * Channel(1) + 0.7152 * Channel(3) + 0.0722 * Channel(5);
+
+        double Channel(int start)
+        {
+            var value = Convert.ToInt32(colour.Substring(start, 2), 16) / 255.0;
+            return value <= 0.04045 ? value / 12.92 : Math.Pow((value + 0.055) / 1.055, 2.4);
+        }
+    }
 }
 
 /// <summary>What the app has already told the user.</summary>

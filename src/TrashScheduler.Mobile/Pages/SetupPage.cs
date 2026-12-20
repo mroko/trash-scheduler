@@ -92,6 +92,7 @@ public sealed class SetupPage : ContentPage
             return Task.CompletedTask;
         }));
         Add(Button("Zapisz", Save));
+        Add(Heading("Telefon"), new Label { Text = "Zgody potrzebne do przypomnień, test i diagnostyka." }, Button("Telefon i diagnostyka", () => Shell.Current.GoToAsync("phone")));
     }
 
     private void Fill(ScheduleData data, AppSettings settings)
@@ -108,7 +109,7 @@ public sealed class SetupPage : ContentPage
         foreach (var type in Enum.GetValues<WasteType>())
         {
             _types[type].IsChecked = settings.Reminders.Types.Contains(type);
-            SetColour(type, settings.Colours.GetValueOrDefault(type, WasteColours.Default[type]));
+            SetColour(type, WasteColours.Of(settings.Colours, type));
         }
 
         _filling = false;
@@ -221,7 +222,7 @@ public sealed class SetupPage : ContentPage
 
         var settings = AppServices.Settings.Read() with { Area = _selection, Reminders = reminders, Colours = new Dictionary<WasteType, string>(_colours) };
         await Task.Run(() => AppServices.Save(settings));
-        await Shell.Current.GoToAsync(Phone.Checks().Any(c => !c.Ok) ? "//phone" : "//home");
+        await Shell.Current.GoToAsync(Phone.Checks().Any(c => !c.Ok) ? "../phone" : "..");
     }
 
     private void Add(params IView[] views)

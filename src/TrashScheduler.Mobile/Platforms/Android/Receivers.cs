@@ -21,7 +21,7 @@ public sealed class AlarmReceiver : BroadcastReceiver
         }
 
         var planned = DateTimeOffset.FromUnixTimeMilliseconds(intent.GetLongExtra(PlannedExtra, 0)).ToLocalTime();
-        AppServices.Notifications.ShowTest($"Zaplanowane na {planned:HH:mm:ss}, pokazane o {DateTimeOffset.Now:HH:mm:ss}.");
+        AppServices.Notifications.ShowTest($"Zaplanowane na {planned:HH:mm:ss}, pokazane o {DateTimeOffset.Now:HH:mm:ss}.", AppServices.Engine.Next()?.Colours ?? []);
     }
 }
 

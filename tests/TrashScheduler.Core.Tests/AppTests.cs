@@ -163,6 +163,24 @@ public sealed class AppTests : IDisposable
     }
 
     [Fact]
+    public async Task A_reminder_has_the_users_colours_of_the_chosen_types_only()
+    {
+        await Publish(DataWith(new() { ["1"] = [("2026-12-21", [WasteType.Mixed, WasteType.Paper, WasteType.Bio])] }, to: "2027-12-31"));
+        _engine.Save(Settings() with
+        {
+            Reminders = ReminderSettings.Default with { Types = new HashSet<WasteType> { WasteType.Mixed, WasteType.Bio } },
+            Colours = new Dictionary<WasteType, string>(WasteColours.Default) { [WasteType.Bio] = "#123456" },
+        });
+        Assert.Equal(["#123456", "#000000"], _engine.Next()!.Value.Colours);
+
+        _clock.Now = At("2026-12-20 19:00");
+        _engine.Refresh("alarm");
+
+        Assert.Equal(["#123456", "#000000"], _phone.Colours);
+        Assert.Null(_engine.Next());
+    }
+
+    [Fact]
     public async Task Running_out_of_data_is_announced_once_per_level()
     {
         await Publish(DataWith(new() { ["1"] = [] }, to: "2026-12-31"));
@@ -306,7 +324,14 @@ public sealed class AppTests : IDisposable
 
         public void Set(int number, DateTimeOffset at) => Alarms[number] = at;
         public void Cancel(int number) => Alarms.Remove(number);
-        public bool ShowReminder(Collection collection, string text) => Add(Shown, text);
+        public IReadOnlyList<string> Colours { get; private set; } = [];
+
+        public bool ShowReminder(string text, IReadOnlyList<string> colours)
+        {
+            Colours = colours;
+            return Add(Shown, text);
+        }
+
         public bool ShowInfo(InfoKind kind, string title, string text) => Add(Info, text);
 
         private bool Add(List<string> list, string text)
