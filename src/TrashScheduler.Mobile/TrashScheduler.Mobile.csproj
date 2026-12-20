@@ -16,20 +16,30 @@
     <ApplicationId>pl.trashscheduler.mobile</ApplicationId>
     <ApplicationDisplayVersion>0.1</ApplicationDisplayVersion>
     <ApplicationVersion>1</ApplicationVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <!-- The signing key and its password stay outside the repository. Without them the app gets this PC's debug key -->
+  <PropertyGroup>
+    <SigningFolder Condition="'$(SigningFolder)' == ''">$(UserProfile)\trash-scheduler-key\</SigningFolder>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)' == 'Release' And Exists('$(SigningFolder)trash-scheduler.keystore')">
+    <AndroidKeyStore>true</AndroidKeyStore>
+    <AndroidSigningKeyStore>$(SigningFolder)trash-scheduler.keystore</AndroidSigningKeyStore>
+    <AndroidSigningKeyAlias>trash-scheduler</AndroidSigningKeyAlias>
+    <AndroidSigningStorePass>file:$(SigningFolder)password.txt</AndroidSigningStorePass>
+    <AndroidSigningKeyPass>file:$(SigningFolder)password.txt</AndroidSigningKeyPass>
   </PropertyGroup>
 
   <ItemGroup>
     <MauiIcon Include="Resources\AppIcon\appicon.svg" ForegroundFile="Resources\AppIcon\appiconfg.svg" Color="#512BD4" />
     <MauiSplashScreen Include="Resources\Splash\splash.svg" Color="#512BD4" BaseSize="128,128" />
-    <MauiImage Include="Resources\Images\*" />
-    <MauiImage Update="Resources\Images\dotnet_bot.png" BaseSize="222,185" />
     <MauiFont Include="Resources\Fonts\*" />
-    <MauiAsset Include="Resources\Raw\**" LogicalName="%(RecursiveDir)%(Filename)%(Extension)" />
   </ItemGroup>
 
   <ItemGroup>
     <PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
-    <PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="11.0.0" />
+    <PackageReference Include="Xamarin.AndroidX.Work.Runtime" Version="2.12.0" />
   </ItemGroup>
 
   <ItemGroup>

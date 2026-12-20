@@ -58,4 +58,13 @@ public static class PolishText
             1 => $"Wystaw dziś: {Names(collection.Types)} (odbiór jutro, {LongDate(collection.Date)})",
             _ => throw new ArgumentException("Reminders are only for today's or tomorrow's collection.", nameof(collection)),
         };
+
+    public static string DataWarning(DataStatus status, DateOnly today) => status.LastDay is not { } last
+        ? "Brak danych na dziś i kolejne dni. Przypomnienia nie będą działać."
+        : (last.DayNumber - today.DayNumber) switch
+        {
+            0 => "Dane kończą się dziś. Sprawdź, czy jest nowy harmonogram.",
+            1 => $"Dane kończą się jutro ({LongDate(last)}). Sprawdź, czy jest nowy harmonogram.",
+            var days => $"Dane kończą się za {days} dni ({LongDate(last)}). Sprawdź, czy jest nowy harmonogram.",
+        };
 }
