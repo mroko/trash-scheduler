@@ -25,7 +25,7 @@ public static class AppServices
     public static void Refresh(string trigger)
     {
         Engine.Refresh(trigger);
-        Changed?.Invoke();
+        ShowChanges();
     }
 
     public static async Task<DownloadResult> UpdateAsync(string trigger)
@@ -38,6 +38,12 @@ public static class AppServices
     public static void Save(AppSettings settings)
     {
         Engine.Save(settings);
+        ShowChanges();
+    }
+
+    private static void ShowChanges()
+    {
+        ScheduleWidget.Update();
         Changed?.Invoke();
     }
 }

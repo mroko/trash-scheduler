@@ -6,6 +6,8 @@ public static class PolishText
     private static readonly string[] Weekdays =
         ["niedziela", "poniedziałek", "wtorek", "środa", "czwartek", "piątek", "sobota"];
 
+    private static readonly string[] WeekdayAbbreviations = ["niedz.", "pon.", "wt.", "śr.", "czw.", "pt.", "sob."];
+
     private static readonly string[] Months =
         ["Styczeń", "Luty", "Marzec", "Kwiecień", "Maj", "Czerwiec", "Lipiec", "Sierpień", "Wrzesień", "Październik", "Listopad", "Grudzień"];
 
@@ -39,6 +41,10 @@ public static class PolishText
     /// <summary>"niedziela, 20 grudnia"</summary>
     public static string LongDate(DateOnly date) =>
         $"{Weekdays[(int)date.DayOfWeek]}, {date.Day} {MonthsGenitive[date.Month - 1]}";
+
+    /// <summary>"niedz., 20 grudnia"</summary>
+    public static string ShortDate(DateOnly date) =>
+        $"{WeekdayAbbreviations[(int)date.DayOfWeek]}, {date.Day} {MonthsGenitive[date.Month - 1]}";
 
     /// <summary>"Grudzień 2026"</summary>
     public static string Month(DateOnly month) => $"{Months[month.Month - 1]} {month.Year}";

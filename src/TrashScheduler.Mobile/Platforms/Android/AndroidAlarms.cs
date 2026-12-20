@@ -7,6 +7,7 @@ namespace TrashScheduler.Mobile;
 /// <summary>Exact alarms that also fire while the phone sleeps.</summary>
 public sealed class AndroidAlarms(Context context) : IAlarms
 {
+    public const int WidgetNumber = 101;
     private const int TestNumber = 100;
 
     private readonly AlarmManager _manager = (AlarmManager)context.GetSystemService(Context.AlarmService)!;

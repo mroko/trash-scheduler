@@ -3,4 +3,6 @@
     <color name="colorPrimary">#37474F</color>
     <color name="colorPrimaryDark">#263238</color>
     <color name="colorAccent">#37474F</color>
+    <color name="widgetBackground">#FFFFFF</color>
+    <color name="widgetText">#212121</color>
 </resources>
