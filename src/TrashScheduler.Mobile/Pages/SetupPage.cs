@@ -221,7 +221,7 @@ public sealed class SetupPage : ContentPage
 
         var settings = AppServices.Settings.Read() with { Area = _selection, Reminders = reminders, Colours = new Dictionary<WasteType, string>(_colours) };
         await Task.Run(() => AppServices.Save(settings));
-        await Shell.Current.GoToAsync(Phone.Checks().Any(c => c.Ok == false) ? "//phone" : "//home");
+        await Shell.Current.GoToAsync(Phone.Checks().Any(c => !c.Ok) ? "//phone" : "//home");
     }
 
     private void Add(params IView[] views)

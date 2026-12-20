@@ -6,8 +6,7 @@ using AndroidUri = Android.Net.Uri;
 
 namespace TrashScheduler.Mobile;
 
-/// <param name="Ok">Null when the app has no way to find out.</param>
-public sealed record PhoneCheck(string Title, bool? Ok, string Explanation, Func<Task> Fix);
+public sealed record PhoneCheck(string Title, bool Ok, string Explanation, Func<Task> Fix);
 
 /// <summary>Phone settings that could stop the reminders.</summary>
 public static class Phone
@@ -23,6 +22,7 @@ public static class Phone
         {
             new("Powiadomienia", AppServices.Notifications.RemindersAllowed,
                 "Bez zgody telefon nie pokaże przypomnień.", AllowNotifications),
+            // Also keeps Samsung from putting the app to sleep: its "never sleeping" list leaves out apps allowed here
             new("Bateria bez ograniczeń", power.IsIgnoringBatteryOptimizations(Context.PackageName),
                 "Telefon nie będzie usypiać aplikacji.",
                 () => Open(new Intent(Settings.ActionRequestIgnoreBatteryOptimizations, Package))),
@@ -35,13 +35,6 @@ public static class Phone
         {
             checks.Add(new PhoneCheck("Dokładne alarmy", false, "Bez zgody przypomnienia mogą się spóźniać.",
                 () => Open(new Intent(Settings.ActionRequestScheduleExactAlarm, Package))));
-        }
-
-        if (string.Equals(Build.Manufacturer, "samsung", StringComparison.OrdinalIgnoreCase))
-        {
-            checks.Add(new PhoneCheck("Samsung: aplikacje nigdy nieusypiane", null,
-                "W ustawieniach baterii, w limitach użycia w tle, dodaj „Odpady Reda” do aplikacji nigdy nieusypianych. Aplikacja nie może tego sprawdzić.",
-                () => Open(new Intent("com.samsung.android.sm.ACTION_OPEN_CHECKABLE_LISTACTIVITY").SetPackage("com.samsung.android.lool").PutExtra("activity_type", 2))));
         }
 
         return checks;

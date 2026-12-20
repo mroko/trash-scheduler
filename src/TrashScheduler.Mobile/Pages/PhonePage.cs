@@ -12,9 +12,8 @@ public sealed class PhonePage() : LivePage("Telefon")
         Body.Add(Text("Ustawienia telefonu", 20, bold: true));
         foreach (var check in Phone.Checks())
         {
-            var mark = check.Ok switch { true => "✔", false => "✘", null => "?" };
-            Body.Add(Text($"{mark} {check.Title}", 17, bold: true));
-            if (check.Ok == true)
+            Body.Add(Text($"{(check.Ok ? "✔" : "✘")} {check.Title}", 17, bold: true));
+            if (check.Ok)
                 continue;
             Body.Add(Text(check.Explanation));
             Body.Add(Button("Otwórz ustawienie", async () =>

@@ -29,7 +29,7 @@ public sealed class HomePage() : LivePage("Odbiory")
             Body.Add(Text("UWAGA: włączone dane testowe, to nie są prawdziwe terminy.", bold: true));
         if (DataStatus.Check(calendar, today) is { Level: not DataLevel.Ok } status)
             Body.Add(Text(PolishText.DataWarning(status, today), bold: true));
-        if (Phone.Checks().Any(c => c.Ok == false))
+        if (Phone.Checks().Any(c => !c.Ok))
             Body.Add(Button("Przypomnienia mogą nie działać. Sprawdź telefon", () => Shell.Current.GoToAsync("//phone")));
 
         foreach (var item in HomeScreen.Build(calendar, now))
