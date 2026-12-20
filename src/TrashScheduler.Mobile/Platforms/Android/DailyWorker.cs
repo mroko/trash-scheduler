@@ -5,7 +5,7 @@ using TrashScheduler.Core.App;
 
 namespace TrashScheduler.Mobile;
 
-/// <summary>Downloads the schedule and repairs everything else once a day, also when the app is never opened.</summary>
+/// <summary>Downloads the schedule, checks the city's website and repairs everything else once a day, also when the app is never opened.</summary>
 [Register("pl.trashscheduler.mobile.DailyWorker")]
 public sealed class DailyWorker(Context context, WorkerParameters parameters) : Worker(context, parameters)
 {
@@ -20,6 +20,7 @@ public sealed class DailyWorker(Context context, WorkerParameters parameters) : 
     public override Result DoWork()
     {
         var result = AppServices.UpdateAsync("daily job").GetAwaiter().GetResult();
-        return result == DownloadResult.Failed && RunAttemptCount < MaxAttempts ? Result.InvokeRetry()! : Result.InvokeSuccess()!;
+        var websiteDone = AppServices.CheckWebsiteIfDueAsync().GetAwaiter().GetResult();
+        return (result == DownloadResult.Failed || !websiteDone) && RunAttemptCount < MaxAttempts ? Result.InvokeRetry()! : Result.InvokeSuccess()!;
     }
 }

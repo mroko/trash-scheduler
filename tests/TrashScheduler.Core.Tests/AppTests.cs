@@ -309,39 +309,6 @@ public sealed class AppTests : IDisposable
         Assert.Null(Setup.Problem(area, ok with { Types = new HashSet<WasteType>(), Enabled = false }));
     }
 
-    private sealed class Clock : TimeProvider
-    {
-        public DateTimeOffset Now { get; set; }
-        public override DateTimeOffset GetUtcNow() => Now.ToUniversalTime();
-    }
-
-    private sealed class FakePhone : IAlarms, INotifications
-    {
-        public Dictionary<int, DateTimeOffset> Alarms { get; } = [];
-        public List<string> Shown { get; } = [];
-        public List<string> Info { get; } = [];
-        public bool Blocked { get; set; }
-
-        public void Set(int number, DateTimeOffset at) => Alarms[number] = at;
-        public void Cancel(int number) => Alarms.Remove(number);
-        public IReadOnlyList<string> Colours { get; private set; } = [];
-
-        public bool ShowReminder(string text, IReadOnlyList<string> colours)
-        {
-            Colours = colours;
-            return Add(Shown, text);
-        }
-
-        public bool ShowInfo(InfoKind kind, string title, string text) => Add(Info, text);
-
-        private bool Add(List<string> list, string text)
-        {
-            if (!Blocked)
-                list.Add(text);
-            return !Blocked;
-        }
-    }
-
     private sealed class FakeServer : HttpMessageHandler
     {
         public HttpStatusCode Status { get; set; } = HttpStatusCode.OK;

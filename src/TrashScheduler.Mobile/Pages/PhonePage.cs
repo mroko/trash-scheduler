@@ -61,8 +61,6 @@ public sealed class PhonePage() : LivePage("Telefon")
         await DisplayAlertAsync("Test", "Zgaś ekran i poczekaj minutę na powiadomienie.", "OK");
     }
 
-    private static string Time(DateTimeOffset? time) => time is { } t ? $"{RedaTime.ToLocal(t):dd.MM.yyyy HH:mm:ss}" : "nigdy";
-
     private static string Delay(ReminderLogEntry entry)
     {
         var delay = entry.Shown - entry.Planned;

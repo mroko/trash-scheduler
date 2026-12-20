@@ -93,6 +93,7 @@ public sealed class SetupPage : ContentPage
         }));
         Add(Button("Zapisz", Save));
         Add(Heading("Telefon"), new Label { Text = "Zgody potrzebne do przypomnień, test i diagnostyka." }, Button("Telefon i diagnostyka", () => Shell.Current.GoToAsync("phone")));
+        Add(Heading("Strona miasta"), new Label { Text = "Powiadomienia o zmianach harmonogramu na stronie miasta." }, Button("Sprawdzanie strony", () => Shell.Current.GoToAsync("website")));
     }
 
     private void Fill(ScheduleData data, AppSettings settings)

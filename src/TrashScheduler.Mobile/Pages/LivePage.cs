@@ -1,3 +1,5 @@
+using TrashScheduler.Core;
+
 namespace TrashScheduler.Mobile.Pages;
 
 /// <summary>A scrolling page that is filled again whenever it opens or the data behind it changes.</summary>
@@ -46,6 +48,8 @@ public abstract class LivePage : ContentPage
         };
         return button;
     }
+
+    protected static string Time(DateTimeOffset? time) => time is { } t ? $"{RedaTime.ToLocal(t):dd.MM.yyyy HH:mm:ss}" : "nigdy";
 
     private void OnChanged() => Dispatcher.Dispatch(Show);
 }

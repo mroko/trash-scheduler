@@ -25,6 +25,13 @@ public sealed class AlarmReceiver : BroadcastReceiver
     }
 }
 
+/// <summary>The button under the notification about a change of the city's website.</summary>
+[BroadcastReceiver(Name = "pl.trashscheduler.mobile.ReviewedReceiver", Exported = false)]
+public sealed class ReviewedReceiver : BroadcastReceiver
+{
+    public override void OnReceive(Context? context, Intent? intent) => AppServices.ChangeWebsite(w => w.MarkReviewed());
+}
+
 /// <summary>Android forgets alarms after these events, or they would fire at the wrong time.</summary>
 [BroadcastReceiver(Name = "pl.trashscheduler.mobile.SystemReceiver", Exported = false)]
 [IntentFilter([Intent.ActionBootCompleted, Intent.ActionMyPackageReplaced, Intent.ActionTimeChanged, Intent.ActionTimezoneChanged])]

@@ -11,6 +11,7 @@ public partial class App : Application
         InitializeComponent();
         Routing.RegisterRoute("setup", typeof(SetupPage));
         Routing.RegisterRoute("phone", typeof(PhonePage));
+        Routing.RegisterRoute("website", typeof(WebsitePage));
     }
 
     protected override Window CreateWindow(IActivationState? activationState)
@@ -27,5 +28,6 @@ public partial class App : Application
         AppServices.Refresh("app");
         if (!(DateTimeOffset.UtcNow - AppServices.Schedule.State.Read().LastSuccess < DownloadAgainAfter))
             await AppServices.UpdateAsync("app");
+        await AppServices.CheckWebsiteIfDueAsync();
     });
 }

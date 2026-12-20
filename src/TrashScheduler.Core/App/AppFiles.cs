@@ -125,4 +125,5 @@ public static class AtomicFile
 [JsonSerializable(typeof(AppSettings))]
 [JsonSerializable(typeof(AppState))]
 [JsonSerializable(typeof(DownloadState))]
+[JsonSerializable(typeof(WebsiteState))]
 public sealed partial class AppJsonContext : JsonSerializerContext;

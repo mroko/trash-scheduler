@@ -29,16 +29,20 @@ public sealed class AndroidNotifications : INotifications
 
     public bool ShowReminder(string text, IReadOnlyList<string> colours) => Show(ReminderId, Reminders, "Odbiór odpadów", text, colours);
 
-    public bool ShowInfo(InfoKind kind, string title, string text) => Show(FirstInfoId + (int)kind, Info, title, text, []);
+    public bool ShowInfo(InfoKind kind, string title, string text, string? link = null) =>
+        Show(FirstInfoId + (int)kind, Info, title, text, [], link, withReviewedButton: kind == InfoKind.WebsiteChanged);
+
+    public void Hide(InfoKind kind) => _manager.Cancel(FirstInfoId + (int)kind);
 
     public void ShowTest(string text, IReadOnlyList<string> colours) => Show(TestId, Reminders, "Testowe przypomnienie", text, colours);
 
-    private bool Show(int id, string channel, string title, string text, IReadOnlyList<string> colours)
+    private bool Show(int id, string channel, string title, string text, IReadOnlyList<string> colours, string? link = null, bool withReviewedButton = false)
     {
         if (!Allowed(channel))
             return false;
 
-        var open = PendingIntent.GetActivity(_context, 0, new Intent(_context, typeof(MainActivity)), PendingIntentFlags.Immutable);
+        var target = link is null ? new Intent(_context, typeof(MainActivity)) : new Intent(Intent.ActionView, Android.Net.Uri.Parse(link));
+        var open = PendingIntent.GetActivity(_context, link is null ? 0 : id, target, PendingIntentFlags.Immutable | PendingIntentFlags.UpdateCurrent);
         var builder = new Notification.Builder(_context, channel)
             .SetSmallIcon(Resource.Drawable.ic_bin)
             .SetContentTitle(title)
@@ -46,9 +50,15 @@ public sealed class AndroidNotifications : INotifications
             .SetStyle(new Notification.BigTextStyle().BigText(text))
             .SetCategory(Notification.CategoryReminder)
             .SetContentIntent(open)
-            .SetAutoCancel(true);
+            .SetAutoCancel(!withReviewedButton); // stays until the button is pressed
         if (colours.Count > 0)
             builder.SetLargeIcon(ColourStripes.Draw(colours));
+        if (withReviewedButton)
+        {
+            var reviewed = PendingIntent.GetBroadcast(_context, 0, new Intent(_context, typeof(ReviewedReceiver)), PendingIntentFlags.Immutable);
+            builder.AddAction(new Notification.Action.Builder(null, "Sprawdzone", reviewed).Build());
+        }
+
         _manager.Notify(id, builder.Build());
         return true;
     }

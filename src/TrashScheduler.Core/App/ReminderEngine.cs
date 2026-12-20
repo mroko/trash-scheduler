@@ -13,10 +13,14 @@ public interface INotifications
     /// <param name="colours">One for each waste type in the text.</param>
     bool ShowReminder(string text, IReadOnlyList<string> colours);
 
-    bool ShowInfo(InfoKind kind, string title, string text);
+    /// <param name="link">Web page to open instead of the app.</param>
+    bool ShowInfo(InfoKind kind, string title, string text, string? link = null);
+
+    void Hide(InfoKind kind);
 }
 
-public enum InfoKind { DataEnding, AddressUnknown, AppOutdated }
+// The order gives the numbers of the notifications, so new values go to the end
+public enum InfoKind { DataEnding, AddressUnknown, AppOutdated, WebsiteChanged, WebsiteUnavailable, WebsiteFormat }
 
 /// <summary>
 /// The only place that shows reminders and sets alarms. Every event (alarm, restart, new data, changed

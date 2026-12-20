@@ -70,6 +70,8 @@ public sealed class HomePage : LivePage
             Body.Add(Banner("UWAGA: włączone dane testowe, to nie są prawdziwe terminy."));
         if (DataStatus.Check(calendar, today) is { Level: not DataLevel.Ok } status)
             Body.Add(Banner(PolishText.DataWarning(status, today)));
+        if (WebsiteMonitor.Changes(AppServices.Website.State).Count > 0)
+            Body.Add(Banner("Zmiana na stronie miasta. Dotknij, aby zobaczyć.", "website"));
         if (Phone.Checks().Any(c => !c.Ok))
             Body.Add(Banner("Przypomnienia mogą nie działać. Dotknij, aby sprawdzić ustawienia telefonu.", "phone"));
 
