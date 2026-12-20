@@ -1,0 +1,5 @@
+[
+  // Mid-year changes. Each entry replaces one day of one area completely:
+  // { "area": "5", "date": "2025-12-24", "types": [], "note": "Wigilia, moved to 27 December", "source": "https://miasto.reda.pl/..." }
+  // Areas: 1-6, multi. Types: bio, large, paper, green, plastic, ashes, glass, mixed.
+]

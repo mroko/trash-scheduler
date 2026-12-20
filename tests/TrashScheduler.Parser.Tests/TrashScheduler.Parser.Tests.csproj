@@ -20,6 +20,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\src\TrashScheduler.Parser\TrashScheduler.Parser.csproj" />
+    <ProjectReference Include="..\..\src\TrashScheduler.Core\TrashScheduler.Core.csproj" />
   </ItemGroup>
 
 </Project>

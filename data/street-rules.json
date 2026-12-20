@@ -1,0 +1,22 @@
+{
+  // City spelling -> TERYT name, only where automatic matching fails
+  "aliases": {},
+
+  // "text" must be exactly what the city published. If the city changes it, the parser stops until the rule is reviewed.
+  "numbers": [
+    { "text": "Pucka (numery nieparzyste od 7 do 61)", "street": "Pucka",
+      "numbers": [{ "parity": "odd", "from": "7", "to": "61" }] },
+    { "text": "Pucka (numery parzyste od 58d do 98)", "street": "Pucka",
+      "numbers": [{ "parity": "even", "from": "58d", "to": "98" }] },
+    { "text": "Pucka (10a - 58/parzyste)", "street": "Pucka",
+      "numbers": [{ "parity": "even", "from": "10a", "to": "58" }] },
+    { "text": "Pucka (od 2-10 parzyste i od 1-5 nieparzyste)", "street": "Pucka",
+      "numbers": [{ "parity": "even", "from": "2", "to": "10" }, { "parity": "odd", "from": "1", "to": "5" }] },
+    { "text": "Aleja Lipowa numery nieparzyste bez 11, 13, 15, 17, 19)", "street": "Aleja Lipowa",
+      "numbers": [{ "parity": "odd", "exclude": [11, 13, 15, 17, 19] }] },
+    { "text": "Aleja Lipowa numery parzyste od ulicy Pogodnej do Miłej (od nr 24B1 do 98) oraz nieparzyste numery od 11 do 19", "street": "Aleja Lipowa",
+      "numbers": [{ "parity": "even", "from": "24B1", "to": "98" }, { "parity": "odd", "from": "11", "to": "19" }] },
+    { "text": "Aleja Lipowa numery parzyste od 2 do 24", "street": "Aleja Lipowa",
+      "numbers": [{ "parity": "even", "from": "2", "to": "24" }] }
+  ]
+}
