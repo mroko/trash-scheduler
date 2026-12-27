@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+	<!-- The city's website uses Certum's root certificate from 2018, which Android 13 does not know yet.
+	     SHA-256 FE7696573855773E37A95E7AD4D9CC96C30157C15D31765BA9B15704E1AE78FD, the same as in the lists of Mozilla and Windows. -->
+	<domain-config cleartextTrafficPermitted="false">
+		<domain includeSubdomains="true">reda.pl</domain>
+		<trust-anchors>
+			<certificates src="system" />
+			<certificates src="@raw/certum_trusted_root_ca" />
+		</trust-anchors>
+	</domain-config>
+</network-security-config>
